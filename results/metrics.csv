@@ -1,0 +1,5 @@
+modèle,RMSE,précision@10,couverture
+Popularité,0.9643,0.1204,0.0289
+SVD (filtrage collaboratif),0.9138,0.1264,0.2381
+Contenu (genres),0.9173,0.0112,0.4031
+Moyenne globale (référence),1.0386,,

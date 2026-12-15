@@ -45,40 +45,53 @@ const server = {
     }),
 }
 
-let enginePromise = null
-
-async function loadEngine() {
-  const load = async (name) => {
+async function load(name) {
+  try {
     const response = await fetch(`${import.meta.env.BASE_URL}data/${name}`)
     if (!response.ok) throw new Error(`Erreur ${response.status}`)
-    return response
-  }
-  try {
-    const [movies, factors] = await Promise.all([
-      load('movies.json').then((r) => r.json()),
-      load('factors.bin').then((r) => r.arrayBuffer()),
-    ])
-    return createEngine(movies, factors)
+    return await (name.endsWith('.json') ? response.json() : response.arrayBuffer())
   } catch {
-    enginePromise = null // permet de réessayer
-    throw new Error('Impossible de charger les films. Vérifie ta connexion, puis réessaie.')
+    throw new Error('Impossible de charger les données. Vérifie ta connexion, puis réessaie.')
   }
 }
 
-// Les données ne sont chargées qu'une fois, à la première demande.
-async function withEngine(action, signal) {
-  enginePromise ??= loadEngine()
-  const engine = await enginePromise
+// Garde le résultat d'un chargement, sauf en cas d'échec : la demande suivante réessaie.
+function once(action) {
+  let promise = null
+  return () => {
+    promise ??= action().catch((error) => {
+      promise = null
+      throw error
+    })
+    return promise
+  }
+}
+
+// Le catalogue (léger) suffit pour parcourir et chercher. Le modèle (plus lourd) suit en arrière-plan,
+// pendant que le visiteur choisit ses films ; les recommandations l'attendent.
+const getCatalog = once(async () => {
+  const engine = createEngine(await load('movies.json'))
+  setTimeout(() => getRecommender().catch(() => {})) // un échec sera signalé à la demande de recommandations
+  return engine
+})
+const getRecommender = once(async () => {
+  const engine = await getCatalog()
+  engine.setFactors(await load('factors.bin'))
+  return engine
+})
+
+async function run(source, action, signal) {
+  const engine = await source()
   signal?.throwIfAborted()
   return action(engine)
 }
 
 const browser = {
-  search: (query, signal) => withEngine((engine) => engine.search(query, 8), signal),
-  popular: (options, signal) => withEngine((engine) => engine.popular(options), signal),
-  genres: () => withEngine((engine) => engine.genres()),
+  search: (query, signal) => run(getCatalog, (engine) => engine.search(query, 8), signal),
+  popular: (options, signal) => run(getCatalog, (engine) => engine.popular(options), signal),
+  genres: () => run(getCatalog, (engine) => engine.genres()),
   criteria: async () => DEFAULT_CRITERIA,
-  recommend: (movieIds, criterion, signal) => withEngine((engine) => engine.recommend(movieIds, criterion), signal),
+  recommend: (movieIds, criterion, signal) => run(getRecommender, (engine) => engine.recommend(movieIds, criterion), signal),
 }
 
 export const api = USE_API ? server : browser

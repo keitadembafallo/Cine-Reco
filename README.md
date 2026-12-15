@@ -1,6 +1,8 @@
 # CinéReco — recommandation de films (MovieLens)
 
-**Version en ligne : https://keitadembafallo.github.io/Cine-Reco/**
+**L'application est en ligne : https://keitadembafallo.github.io/Cine-Reco/**
+
+Elle s'utilise directement dans le navigateur, sur ordinateur ou téléphone, sans compte ni installation.
 
 Projet personnel : une application web qui recommande 10 films à un visiteur à partir de quelques
 films qu'il a aimés. Pas de compte : le visiteur cherche des films par titre ou les choisit parmi
@@ -8,6 +10,7 @@ les plus populaires (par genre), puis choisit un critère de recommandation.
 
 - **Backend** : Python, scikit-learn (SVD) et une API FastAPI.
 - **Frontend** : React + Vite + Tailwind CSS.
+- **Hébergement** : GitHub Pages, sans serveur, mis à jour à chaque push sur `main`.
 - **Données** : [MovieLens](https://grouplens.org/datasets/movielens/) (GroupLens, Université du Minnesota),
   et [Wikidata](https://www.wikidata.org) pour les titres français.
 
@@ -19,6 +22,14 @@ les plus populaires (par genre), puis choisit un critère de recommandation.
                     filtrage + SVD                        recommandations        :8000
 ```
 
+Ce schéma est celui de la version locale. Le site en ligne se passe de l'API :
+
+```
+ artifacts/ ──► src/export_web.py ──► frontend/public/data/ ──► frontend/src/engine.js ──► site GitHub Pages
+                                      (2,7 Mo)                  recommandations calculées
+                                                                dans le navigateur
+```
+
 ```
 ├── src/
 │   ├── data.py            # téléchargement / chargement des jeux MovieLens
@@ -26,7 +37,7 @@ les plus populaires (par genre), puis choisit un critère de recommandation.
 │   ├── french_titles.py   # titres français des films (Wikidata), pour la recherche
 │   ├── export_web.py      # données du site publié (frontend/public/data/)
 │   ├── recommender.py     # recherche, films populaires, recommandations par critère
-│   ├── api.py             # API FastAPI (CORS ouvert au front local)
+│   ├── api.py             # API FastAPI, pour la version locale (CORS ouvert au front local)
 │   ├── models.py          # 1re version : 3 modèles comparés sur ml-latest-small
 │   └── evaluate.py        # 1re version : RMSE / précision@10
 ├── artifacts/             # fichiers précalculés lus par l'API (movies.csv, item_factors.npy, titles_fr.csv)
@@ -103,7 +114,10 @@ Il gère aussi les états de chargement (squelettes), les messages quand rien n'
 ne répond pas (avec un bouton « Réessayer »), et l'affichage mobile. La sélection est conservée dans le
 navigateur, et le bouton « retour » fonctionne.
 
-## Lancer l'application
+## Lancer l'application en local
+
+Utile pour développer ou modifier le projet. Pour simplement l'essayer, le
+[site en ligne](https://keitadembafallo.github.io/Cine-Reco/) suffit.
 
 Prérequis : Python 3.10+ et Node.js 20.19+ (ou 22.12+).
 
@@ -133,10 +147,12 @@ Le front appelle l'API sur `http://localhost:8000`. Pour une autre adresse, déf
 ## Version en ligne (GitHub Pages)
 
 Le site publié n'a pas de serveur : les recommandations sont calculées dans le navigateur par
-`frontend/src/engine.js`, qui reprend la logique de `src/recommender.py`. Il charge une fois le catalogue et les
-vecteurs SVD (`frontend/public/data/`, 2,7 Mo avant compression). Les vecteurs y sont arrondis sur 16 bits : deux
-films presque à égalité peuvent échanger leur place. `tests/test_web_engine.py` vérifie que les deux moteurs
-donnent les mêmes résultats.
+`frontend/src/engine.js`, qui reprend la logique de `src/recommender.py`. Les données sont dans
+`frontend/public/data/` (2,7 Mo avant compression) : le catalogue est chargé d'abord, puis les vecteurs SVD en
+arrière-plan pendant que le visiteur choisit ses films. Sa sélection reste dans son navigateur.
+
+Les vecteurs sont arrondis sur 16 bits : deux films presque à égalité peuvent échanger leur place.
+`tests/test_web_engine.py` compare les deux moteurs : environ 99 % des listes sont strictement identiques.
 
 - **En développement** (`npm run dev`), l'application utilise l'API.
 - **Une fois construite** (`npm run build`), elle utilise le moteur du navigateur, sauf si `VITE_API_URL` est défini.

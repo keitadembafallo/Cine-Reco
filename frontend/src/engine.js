@@ -44,7 +44,8 @@ function multiply(matrix, width, vector) {
   return result
 }
 
-export function createEngine({ genre_names: genreNames, n_factors: nFactors, columns }, factorsBuffer) {
+// Le catalogue et la recherche marchent tout de suite ; recommend() demande d'abord setFactors().
+export function createEngine({ genre_names: genreNames, n_factors: nFactors, columns }) {
   const count = columns.id.length
   const indexes = Array.from({ length: count }, (_, i) => i)
   const positions = new Map(columns.id.map((id, i) => [id, i]))
@@ -52,7 +53,7 @@ export function createEngine({ genre_names: genreNames, n_factors: nFactors, col
   const popularityOrder = [...indexes].sort((a, b) => popularity[b] - popularity[a])
   const searchKeys = [columns.title, columns.title_fr].map((titles) => titles.map((t) => normalize(t ?? '')))
 
-  const factors = normalizeRows(Float64Array.from(new Int16Array(factorsBuffer)), nFactors)
+  let factors = null // vecteurs SVD des films
   const genreMatrix = new Float64Array(count * genreNames.length)
   columns.genres.forEach((genres, i) => genres.forEach((g) => (genreMatrix[i * genreNames.length + g] = 1)))
   normalizeRows(genreMatrix, genreNames.length)
@@ -72,6 +73,10 @@ export function createEngine({ genre_names: genreNames, n_factors: nFactors, col
   }
 
   return {
+    setFactors(buffer) {
+      factors = normalizeRows(Float64Array.from(new Int16Array(buffer)), nFactors)
+    },
+
     genres() {
       const counts = genreNames.map(() => 0)
       columns.genres.forEach((genres) => genres.forEach((g) => counts[g]++))

@@ -20,7 +20,8 @@ import { readFileSync } from 'node:fs'
 import { createEngine } from './frontend/src/engine.js'
 const read = (name) => readFileSync(`frontend/public/data/${name}`)
 const bytes = read('factors.bin')
-const engine = createEngine(JSON.parse(read('movies.json')), bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.length))
+const engine = createEngine(JSON.parse(read('movies.json')))
+engine.setFactors(bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.length))
 const { queries, selections } = JSON.parse(readFileSync(0))
 console.log(JSON.stringify({
   genres: engine.genres(),

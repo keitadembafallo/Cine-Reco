@@ -1,0 +1,11 @@
+Données dérivées de MovieLens 32M (GroupLens, Université du Minnesota).
+https://grouplens.org/datasets/movielens/32m/
+
+Elles sont redistribuées dans les mêmes conditions que le jeu d'origine : usage de recherche, pas d'usage commercial sans
+l'accord de GroupLens, source à citer, redistribution aux mêmes conditions, aucune garantie.
+GroupLens et l'Université du Minnesota n'ont ni validé ni approuvé ce projet.
+
+F. Maxwell Harper and Joseph A. Konstan. 2015. The MovieLens Datasets: History and Context.
+ACM Transactions on Interactive Intelligent Systems 5, 4, Article 19. https://doi.org/10.1145/2827872
+
+Titres français : Wikidata (CC0). https://www.wikidata.org

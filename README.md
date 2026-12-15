@@ -1,5 +1,7 @@
 # CinéReco — recommandation de films (MovieLens)
 
+**Version en ligne : https://keitadembafallo.github.io/Cine-Reco/**
+
 Projet personnel : une application web qui recommande 10 films à un visiteur à partir de quelques
 films qu'il a aimés. Pas de compte : le visiteur cherche des films par titre ou les choisit parmi
 les plus populaires (par genre), puis choisit un critère de recommandation.
@@ -22,6 +24,7 @@ les plus populaires (par genre), puis choisit un critère de recommandation.
 │   ├── data.py            # téléchargement / chargement des jeux MovieLens
 │   ├── build_index.py     # précalcul : catalogue filtré + vecteurs SVD des films
 │   ├── french_titles.py   # titres français des films (Wikidata), pour la recherche
+│   ├── export_web.py      # données du site publié (frontend/public/data/)
 │   ├── recommender.py     # recherche, films populaires, recommandations par critère
 │   ├── api.py             # API FastAPI (CORS ouvert au front local)
 │   ├── models.py          # 1re version : 3 modèles comparés sur ml-latest-small
@@ -30,7 +33,8 @@ les plus populaires (par genre), puis choisit un critère de recommandation.
 ├── frontend/              # application React (3 pages : présentation, choix des films, recommandations)
 ├── notebooks/01_exploration.ipynb
 ├── results/metrics.csv    # résultats de la comparaison (ml-latest-small)
-├── tests/test_api.py      # tests des routes de l'API
+├── tests/                 # routes de l'API, et comparaison du moteur du site avec celui de l'API
+├── .github/workflows/     # publication automatique du site
 ├── data/                  # jeux de données téléchargés (non versionnés)
 └── requirements.txt
 ```
@@ -113,7 +117,7 @@ uvicorn src.api:app --reload       # API sur http://localhost:8000
 ```
 
 Pour changer les seuils de notes, modifier `MIN_RATINGS`, `MIN_RATINGS_RECENT` ou `RECENT_YEAR` en haut de
-`src/build_index.py`, puis relancer `src.build_index` **et** `src.french_titles`.
+`src/build_index.py`, puis relancer `src.build_index`, `src.french_titles` **et** `src.export_web`.
 
 **2. Frontend** (dans un second terminal)
 
@@ -126,10 +130,30 @@ npm run dev                        # application sur http://localhost:5173
 Le front appelle l'API sur `http://localhost:8000`. Pour une autre adresse, définir `VITE_API_URL`
 (par exemple dans `frontend/.env.local`).
 
-**Tests**
+## Version en ligne (GitHub Pages)
+
+Le site publié n'a pas de serveur : les recommandations sont calculées dans le navigateur par
+`frontend/src/engine.js`, qui reprend la logique de `src/recommender.py`. Il charge une fois le catalogue et les
+vecteurs SVD (`frontend/public/data/`, 2,7 Mo avant compression). Les vecteurs y sont arrondis sur 16 bits : deux
+films presque à égalité peuvent échanger leur place. `tests/test_web_engine.py` vérifie que les deux moteurs
+donnent les mêmes résultats.
+
+- **En développement** (`npm run dev`), l'application utilise l'API.
+- **Une fois construite** (`npm run build`), elle utilise le moteur du navigateur, sauf si `VITE_API_URL` est défini.
+
+Chaque push sur `main` publie le site (`.github/workflows/deploy.yml`). Après un changement du catalogue, lancer
+`python -m src.export_web` avant de pousser. Pour essayer cette version sans la publier :
 
 ```bash
-python -m pytest                   # tests des routes de l'API
+cd frontend
+npm run build
+npm run preview                    # http://localhost:4173
+```
+
+## Tests
+
+```bash
+python -m pytest                   # routes de l'API et moteur du site (Node.js requis pour ce dernier)
 cd frontend && npm run lint && npm run build
 ```
 

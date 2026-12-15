@@ -8,10 +8,10 @@ const STEPS = [
 export default function Header({ route }) {
   const current = STEPS.findIndex((s) => s.route === route)
   return (
-    <header className="sticky top-0 z-30 border-b border-zinc-800/80 bg-zinc-950/85 backdrop-blur">
+    <header className="sticky top-0 z-30 border-b border-zinc-800/80 bg-zinc-950/70 backdrop-blur">
       <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
         <a href={`#${ROUTES.home}`} className="flex items-center gap-2 font-semibold tracking-tight">
-          <span aria-hidden className="grid size-7 place-items-center rounded-lg bg-amber-400 text-sm text-zinc-950">
+          <span aria-hidden className="grid size-7 place-items-center rounded-lg bg-marque text-sm text-zinc-950">
             ★
           </span>
           CinéReco

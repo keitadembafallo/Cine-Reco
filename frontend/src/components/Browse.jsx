@@ -69,7 +69,7 @@ export default function Browse({ isSelected, toggle }) {
               onClick={() => selectGenre(chip.name)}
               className={`shrink-0 rounded-full border px-3.5 py-1.5 text-sm transition-colors ${
                 genre === chip.name
-                  ? 'border-amber-400 bg-amber-400 font-semibold text-zinc-950'
+                  ? 'border-transparent bg-marque bg-origin-border font-semibold text-zinc-950'
                   : 'border-zinc-700 text-zinc-300 hover:border-zinc-500 hover:text-zinc-100'
               }`}
             >

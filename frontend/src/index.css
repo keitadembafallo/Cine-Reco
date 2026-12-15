@@ -1,6 +1,19 @@
 @import "tailwindcss";
 
 @theme {
+  /* Les gris « zinc » sont teintés en violet nuit : toute l'interface suit. */
+  --color-zinc-50: #faf8ff;
+  --color-zinc-100: #f3f0fb;
+  --color-zinc-200: #e4def3;
+  --color-zinc-300: #d3cbe7;
+  --color-zinc-400: #b8aed3;
+  --color-zinc-500: #a196c0;
+  --color-zinc-600: #6d608f;
+  --color-zinc-700: #493d69;
+  --color-zinc-800: #32284f;
+  --color-zinc-900: #211937;
+  --color-zinc-950: #150f26;
+
   --animate-fade-up: fade-up 0.35s ease-out both;
   --animate-fade-in: fade-in 0.25s ease-out both;
 
@@ -21,6 +34,24 @@
   body {
     @apply bg-zinc-950 text-zinc-100 antialiased;
   }
+}
+
+/* Halos de couleur fixes derrière toutes les pages */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(60rem 36rem at 95% -10%, rgb(236 72 153 / 0.34), transparent 70%),
+    radial-gradient(52rem 36rem at 0% 0%, rgb(124 58 237 / 0.38), transparent 70%),
+    radial-gradient(56rem 34rem at 60% 115%, rgb(14 165 233 / 0.24), transparent 70%);
+}
+
+/* Dégradé de la marque : actions principales, logo, élément choisi */
+@utility bg-marque {
+  background-image: linear-gradient(100deg, #fcd34d, #fb923c 50%, #f472b6);
 }
 
 /* Barres de défilement horizontales discrètes (genres, sélection) */

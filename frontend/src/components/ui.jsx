@@ -16,7 +16,7 @@ export function GenreBadges({ genres, max = genres.length }) {
 }
 
 const BUTTON_STYLES = {
-  primary: 'bg-amber-400 text-zinc-950 hover:bg-amber-300 disabled:bg-zinc-800 disabled:text-zinc-500',
+  primary: 'bg-marque text-zinc-950 hover:brightness-110 disabled:bg-zinc-800 disabled:bg-none disabled:text-zinc-400 disabled:brightness-100',
   secondary: 'border border-zinc-700 text-zinc-100 hover:border-zinc-500 hover:bg-zinc-900',
   ghost: 'text-zinc-400 hover:text-zinc-100',
 }

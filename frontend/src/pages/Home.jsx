@@ -8,6 +8,8 @@ const STEPS = [
   { title: 'Découvre 10 films', text: 'Change de critère ou de sélection autant que tu veux, les résultats suivent.' },
 ]
 
+const STEP_COLORS = ['bg-amber-300', 'bg-pink-400', 'bg-sky-400']
+
 const CRITERIA_DETAILS = {
   similar: 'On compare ta sélection aux notes de 200 000 spectateurs : les films aimés par les mêmes personnes ressortent.',
   genres: 'On repère les genres de ta sélection et on cherche les films qui leur ressemblent le plus.',
@@ -20,7 +22,8 @@ export default function Home({ selectionCount }) {
       <section className="py-14 sm:py-20 motion-safe:animate-fade-up">
         <p className="text-sm font-medium text-amber-400">Recommandation de films · MovieLens</p>
         <h1 className="mt-3 max-w-3xl text-4xl font-bold tracking-tight text-balance sm:text-5xl">
-          Dis-nous quels films tu as aimés, on te dit quoi regarder ensuite.
+          Dis-nous quels films tu as aimés, on te dit{' '}
+          <span className="bg-marque bg-clip-text text-transparent">quoi regarder ensuite.</span>
         </h1>
         <p className="mt-5 max-w-2xl text-lg text-zinc-400 text-pretty">
           CinéReco s’appuie sur 32 millions de notes de spectateurs pour te proposer dix films adaptés à tes goûts.
@@ -47,7 +50,7 @@ export default function Home({ selectionCount }) {
               style={{ animationDelay: `${100 + i * 80}ms` }}
               className="rounded-2xl border border-zinc-800 bg-zinc-900/60 p-5 motion-safe:animate-fade-up"
             >
-              <span className="grid size-8 place-items-center rounded-full bg-amber-400/15 text-sm font-bold text-amber-300">
+              <span className={`grid size-8 place-items-center rounded-full text-sm font-bold text-zinc-950 ${STEP_COLORS[i]}`}>
                 {i + 1}
               </span>
               <h3 className="mt-4 font-semibold">{step.title}</h3>

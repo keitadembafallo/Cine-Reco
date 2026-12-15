@@ -6,6 +6,7 @@ import pytest
 from fastapi.testclient import TestClient
 
 from src.api import app
+from src.recommender import get_recommender
 
 TOY_STORY, TOY_STORY_2, GODFATHER = 1, 3114, 858
 
@@ -88,6 +89,14 @@ def test_popular_by_genre(client):
     page = client.get("/api/movies/popular", params={"genre": "Horror", "limit": 10}).json()
     assert all("Horror" in m["genres"] for m in page["items"])
     assert client.get("/api/movies/popular", params={"genre": "Nope"}).status_code == 404
+
+
+def test_recent_movies_have_lower_threshold():
+    movies = get_recommender().movies
+    recent = movies["year"].ge(2020).fillna(False)
+    assert movies.loc[recent, "n_ratings"].min() >= 30
+    assert (movies.loc[recent, "n_ratings"] < 100).any()
+    assert movies.loc[~recent, "n_ratings"].min() >= 100
 
 
 def test_get_movies_by_ids(client):

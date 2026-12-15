@@ -6,7 +6,8 @@ les plus populaires (par genre), puis choisit un critère de recommandation.
 
 - **Backend** : Python, scikit-learn (SVD) et une API FastAPI.
 - **Frontend** : React + Vite + Tailwind CSS.
-- **Données** : [MovieLens](https://grouplens.org/datasets/movielens/) (GroupLens, Université du Minnesota).
+- **Données** : [MovieLens](https://grouplens.org/datasets/movielens/) (GroupLens, Université du Minnesota),
+  et [Wikidata](https://www.wikidata.org) pour les titres français.
 
 ## Architecture
 
@@ -38,14 +39,17 @@ les plus populaires (par genre), puis choisit un critère de recommandation.
 
 ### Données
 On utilise **MovieLens 32M** : 32 millions de notes (de 0,5 à 5) données par 200 948 utilisateurs
-sur 84 432 films. On garde les **12 191 films ayant au moins 100 notes**. Ils représentent 97,6 % des
-notes, et leurs vecteurs sont fiables. Le précalcul demande environ 2,7 Go de mémoire vive au maximum, ce qui passe sur un PC portable. Le
-résultat ne pèse que 4 Mo et se charge en environ 1 s au démarrage de l'API.
+sur 84 432 films. On garde les films ayant au moins 100 notes, ou **30 notes pour les films sortis depuis
+2020**, qui ont eu moins de temps pour être notés. Il reste **12 740 films**, qui représentent 97,7 % des
+notes. Les notes s'arrêtent au 12 octobre 2023 : aucun film plus récent n'est proposé.
+
+Le précalcul demande environ 2,7 Go de mémoire vive au maximum, ce qui passe sur un PC portable. Le résultat
+ne pèse que 4 Mo et se charge en environ 1 s au démarrage de l'API.
 
 ### Recherche en français et en anglais
 Les titres MovieLens sont surtout en anglais. `src/french_titles.py` récupère une fois pour toutes les
-titres français sur [Wikidata](https://www.wikidata.org) à partir des identifiants IMDb : 11 251 films sur
-12 191 en ont un. « Le Parrain » et « The Godfather » trouvent donc le même film. Les suggestions de
+titres français sur Wikidata à partir des identifiants IMDb : 11 709 films sur
+12 740 en ont un. « Le Parrain » et « The Godfather » trouvent donc le même film. Les suggestions de
 recherche montrent les deux titres ; le reste de l'application affiche le titre MovieLens.
 
 ### Modèle
@@ -77,8 +81,8 @@ Documentation interactive : http://localhost:8000/docs
 | `POST /api/recommendations` | corps `{"movie_ids": [1, 858], "criterion": "similar", "limit": 10}` |
 | `GET /api/health` | état de l'API |
 
-Chaque film renvoyé contient : `id`, `title` (lisible : « The Matrix » plutôt que « Matrix, The »), `title_fr` (titre français, ou `null`), `year`,
-`genres`, `n_ratings`, `mean_rating`, `imdb_id`, `tmdb_id`.
+Chaque film renvoyé contient : `id`, `title` (lisible : « The Matrix » plutôt que « Matrix, The »),
+`title_fr` (titre français, ou `null`), `year`, `genres`, `n_ratings`, `mean_rating`, `imdb_id`, `tmdb_id`.
 
 ### Frontend
 Il a trois pages :
@@ -87,6 +91,9 @@ Il a trois pages :
   parcours des films populaires filtrés par genre. La sélection, modifiable, reste affichée en bas de
   l'écran ;
 - **recommandations** : le choix du critère et 10 cartes (titre, année, genres, note moyenne, lien IMDb).
+
+Le fond est violet nuit avec des dégradés, et chaque carte de film prend une légère teinte selon son premier
+genre. Les couleurs se règlent dans `frontend/src/index.css` et `frontend/src/labels.js`.
 
 Il gère aussi les états de chargement (squelettes), les messages quand rien n'est trouvé ou quand l'API
 ne répond pas (avec un bouton « Réessayer »), et l'affichage mobile. La sélection est conservée dans le
@@ -104,6 +111,9 @@ python -m src.build_index          # seulement si artifacts/ est absent : télé
 python -m src.french_titles        # seulement si artifacts/titles_fr.csv est absent
 uvicorn src.api:app --reload       # API sur http://localhost:8000
 ```
+
+Pour changer les seuils de notes, modifier `MIN_RATINGS`, `MIN_RATINGS_RECENT` ou `RECENT_YEAR` en haut de
+`src/build_index.py`, puis relancer `src.build_index` **et** `src.french_titles`.
 
 **2. Frontend** (dans un second terminal)
 
@@ -129,9 +139,9 @@ cd frontend && npm run lint && npm run build
 
 | Films aimés | Les gens aux goûts proches des tiens ont aimé | Dans tes genres préférés |
 |---|---|---|
-| Toy Story | Toy Story 2, Toy Story 3, A Bug's Life, Wallace & Gromit, Monsters, Inc. | Toy Story 2, Monsters, Inc., The Emperor's New Groove, Moana |
-| Heat, The Godfather | The Godfather: Part II, Goodfellas, Casino, Donnie Brasco, Carlito's Way | Léon, Collateral, Munich, A History of Violence |
-| Inception, Interstellar | Shutter Island, The Prestige, The Martian, Gone Girl, The Imitation Game | Edge of Tomorrow, Watchmen, V for Vendetta, Gravity |
+| Toy Story | Toy Story 2, Toy Story 3, A Bug's Life, Wallace & Gromit, Monsters, Inc. | Toy Story 2, Monsters, Inc., The Emperor's New Groove, Toy Story Toons: Hawaiian Vacation, Moana |
+| Heat, The Godfather | The Godfather: Part II, Goodfellas, Casino, Donnie Brasco, Carlito's Way | Léon, Munich, Collateral, A History of Violence, Elite Squad |
+| Inception, Interstellar | Shutter Island, The Prestige, The Martian, Gone Girl, Arrival | Edge of Tomorrow, Watchmen, V for Vendetta, Gravity, Cloud Atlas |
 
 « Les plus populaires » renvoie toujours les mêmes classiques : The Shawshank Redemption, Forrest Gump,
 Pulp Fiction, The Matrix…
@@ -163,7 +173,8 @@ L'exploration des données se trouve dans `notebooks/01_exploration.ipynb`.
 - Les recommandations à partir d'une liste de films (version actuelle) ne sont pas encore évaluées
   chiffrées. Il faudrait masquer une partie des films aimés d'utilisateurs de test et mesurer le taux de
   films retrouvés dans le top 10.
-- Les hyperparamètres (64 facteurs, seuil de 100 notes, poids 0,1) sont fixés à la main.
+- Les hyperparamètres (64 facteurs, seuils de 100 et 30 notes, poids 0,1) sont fixés à la main.
+- Les recommandations sont moins fiables autour des 549 films récents qui ont entre 30 et 99 notes.
 - Environ 8 % des films n'ont pas de titre français sur Wikidata (souvent parce qu'il est identique) : ils
   ne se trouvent que par leur titre MovieLens.
 - Pas d'affiches : les identifiants TMDB sont renvoyés par l'API, mais leur affichage demanderait une clé TMDB.

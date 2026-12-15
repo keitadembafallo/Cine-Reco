@@ -11721,14 +11721,18 @@ movieId,title,year,genres,n_ratings,mean_rating,imdbId,tmdbId
 210235,Corpus Christi,2019,Drama,158,3.82,8649186,471707
 210271,6 Underground,2019,Action|Adventure|Thriller,881,2.985,8106534,509967
 210455,Gretel & Hansel,2020,Fantasy|Horror|Thriller,183,2.874,9086228,542224
+210469,Like a Boss,2020,Comedy,57,2.096,7545266,526019
 210539,Don't F**k With Cats: Hunting an Internet Killer,2019,Documentary,262,3.809,11318602,656594
 210569,Birds of Prey (And the Fantabulous Emancipation of One Harley Quinn),2020,Action|Adventure|Crime,1338,3.009,7713068,495764
 210571,Fantasy Island,2020,Fantasy|Horror|Sci-Fi,253,2.545,0983946,539537
 210573,The King's Man,2020,Action|Adventure|Comedy,612,3.029,6856242,476669
+210575,The Photograph,2020,Drama|Romance,43,2.337,7798646,589049
 210577,Sonic the Hedgehog,2020,Action|Adventure|Children|Comedy|Fantasy|Sci-Fi,935,3.032,3794354,454626
 210847,Bloodshot,2020,Action|Drama|Fantasy|Sci-Fi,400,2.82,1634106,338762
 210849,The Call of the Wild,2020,Adventure|Children|Drama,258,3.331,7504726,481848
 210851,Emma,2020,Comedy|Drama,569,3.464,9214832,556678
+210855,The Rhythm Section,2020,Action|Mystery|Thriller,76,2.645,7134096,466622
+210857,The Turning,2020,Horror|Thriller,62,2.427,7510346,492611
 210859,Run,2020,Thriller,421,3.397,8633478,546121
 210861,The Gentlemen,2020,Action|Crime,3526,3.863,8367814,522627
 210863,Dolittle,2020,Children|Comedy|Fantasy,257,2.543,6673612,448119
@@ -11738,334 +11742,734 @@ movieId,title,year,genres,n_ratings,mean_rating,imdbId,tmdbId
 210897,John Mulaney & The Sack Lunch Bunch,2019,Children|Comedy,121,3.446,11318624,650073
 210973,Ip Man 4: The Finale,2019,Action|Drama,190,3.355,2076298,449924
 211223,The Grudge,2020,Horror|Mystery,110,2.436,3612126,465086
+211391,Downhill,2020,Drama,75,2.293,4558376,560391
 211726,Escape from Pretoria,2020,Thriller,191,3.346,5797184,502425
+211874,Goldman v Silverman,2020,Comedy|Drama,31,2.726,11620752,664394
 211952,The Personal History of David Copperfield,2019,Drama,148,3.331,6439020,520900
 211966,WHAT DID JACK DO?,2017,Crime|Drama,133,3.274,11644096,528491
 212012,Miss Americana,2020,Documentary,129,3.457,11388580,653567
+212046,The Last Full Measure,2020,Drama,46,3.185,0783640,442065
+212066,The Heist of the Century,2020,Crime|Drama|Thriller,70,3.657,10948718,609242
 212074,Guns Akimbo,2020,Action|Comedy,519,3.141,6902676,457335
 212088,Horse Girl,2020,Drama|Thriller,207,3.147,11388406,653601
+212225,True History of the Kelly Gang,2020,Crime|Drama,54,2.843,4844140,501395
 212281,Mulan,2020,Adventure|Drama|Fantasy,683,2.632,4566758,337401
 212303,The Assistant,2020,Drama,206,3.197,9000224,627463
 212361,Sound of Metal,2019,Drama,1234,3.839,5363618,502033
 212371,The New Mutants,2020,Action|Horror|Sci-Fi,375,2.617,4682266,340102
 212373,I'm Thinking of Ending Things,,Drama|Horror|Thriller,1211,3.481,7939766,500840
+212395,The Thing About Harry,2020,Comedy|Romance,39,2.449,11324534,647325
 212461,The Invisible Man,2020,Horror|Sci-Fi|Thriller,1886,3.468,1051906,570670
 212587,Spenser Confidential,2020,Crime|Drama|Mystery|Thriller,346,2.932,8629748,581600
 212833,Don't Hug Me I'm Scared 3,2014,Animation|Fantasy|Horror,127,3.748,4287118,300790
+212847,After Midnight,2020,Drama|Horror|Romance,41,2.805,8358220,586595
+212851,Buffaloed,2020,Comedy|Drama,67,3.112,8647310,547012
 212869,To All the Boys: P.S. I Still Love You,2020,Comedy|Romance,242,3.021,9354842,565426
 212883,Swallow,2020,Drama|Horror|Thriller,191,3.361,8372298,586461
+213103,The Last Thing He Wanted,2020,Crime|Drama|Mystery,47,1.926,7456312,505225
+213127,Isi & Ossi,2020,Comedy|Romance,43,2.977,9806322,658760
+213129,The Night Clerk,2020,Crime|Drama,76,2.882,7979142,526007
 213207,Onward,2020,Adventure|Animation|Children|Comedy|Fantasy,1732,3.596,7146812,508439
+213213,Impractical Jokers: The Movie,2020,Comedy,48,2.99,9208444,566927
 213319,Superman: Red Son,2020,Action|Animation|Sci-Fi,152,3.174,10985510,618355
+213343,A Fall From Grace,2020,Thriller,35,2.986,11390036,651070
 213347,A Quiet Place Part II,2020,Drama|Sci-Fi|Thriller,1229,3.477,8332922,520763
 213355,Antlers,2020,Horror|Mystery,141,2.922,7740510,516329
+213369,Radioactive,2020,Drama|Romance,96,3.0,6017756,480857
 213397,Promising Young Woman,2020,Crime|Drama|Thriller,1383,3.694,9620292,582014
+213423,Pete Davidson: Alive from New York,2020,Comedy,35,2.871,11474156,673768
+213541,Boys State,2020,Documentary,67,3.59,11095742,653723
 213565,First Cow,2020,Drama,227,3.522,9231040,558582
 213585,The Way Back,2020,Drama,242,3.184,8544498,529485
+213602,The Trip to Greece,2020,Comedy|Drama,56,3.214,10482504,611179
 213604,The Night House,2020,Horror|Thriller,284,3.41,9731534,547565
+213666,Sea Fever,2020,Horror|Sci-Fi|Thriller,75,2.78,2716382,507441
+213668,Taylor Tomlinson: Quarter-Life Crisis,2020,Comedy,79,3.728,11738792,671652
 213892,The Hunt,2020,Action|Horror|Thriller,664,3.232,8244784,514847
 213898,Never Rarely Sometimes Always,2020,Drama,207,3.638,7772582,595671
 213900,Big Time Adolescence,2020,Comedy,141,3.543,3824648,539617
 213914,Greyhound,2020,War,794,3.56,6048922,516486
+213976,Lost Girls,2020,Drama|Mystery|Thriller,72,2.993,3111426,567970
+213990,I Still Believe,2020,Drama,36,2.792,9779516,585244
+213992,The Coma,2020,Action|Fantasy|Romance,54,3.046,6087226,430155
+214050,Saint Frances,2020,Comedy|Drama,58,3.543,9016016,576005
+214070,Marc Maron: End Times Fun,2020,Comedy,34,3.176,11810418,675595
+214138,The Postcard Killings,2020,Crime|Drama,36,2.653,4106514,449756
+214240,Altered Carbon: Resleeved,2020,Animation|Crime|Drama|Fantasy|Mystery|Sci-Fi,67,2.97,9310328,665251
 214242,Blow the Man Down,2019,Drama|Mystery,122,3.258,8299768,586451
 214320,Doctor Who: The Day of the Doctor,2013,Adventure|Sci-Fi,100,3.835,2779318,313106
+214398,After We Collided,2020,Romance,76,2.704,10362466,613504
+214644,The Decline,2020,Thriller,41,3.195,10307440,674607
+214698,Tom Segura: Ball Hog,2020,Comedy,50,3.5,11861072,676601
+214722,The Occupant,2020,Drama|Thriller,72,2.993,9345754,674944
+214736,Beasts Clawing at Straws,2020,Mystery|Thriller,34,3.515,9747594,571648
 214772,Michael Jackson's Thriller,1983,Horror,114,3.61,0088263,92060
 214776,Extraction,2020,Action|Thriller,952,3.285,8936646,545609
+214854,Uncorked,2020,Comedy|Drama,42,2.964,9261218,660609
+214894,Arkansas,2020,Crime|Drama|Thriller,77,2.805,9139586,560204
 214922,Love. Wedding. Repeat,2020,,136,2.574,5096470,624808
+214939,The Other Lamb,2020,Drama|Horror|Thriller,48,2.562,7737734,617786
+215089,Wasp Network,2020,Thriller,43,2.953,6760876,451184
+215117,Coffee & Kareem,2020,Action|Comedy,45,2.844,9898858,615177
+215203,Tigertail,2020,Drama,36,2.958,8902948,544415
 215229,Trolls World Tour,2020,Adventure|Animation|Children|Comedy|Fantasy,143,2.899,6587640,446893
 215335,Justice League Dark: Apokolips War,2020,Action|Animation|Fantasy|Sci-Fi,129,3.306,11079148,618344
 215353,Minari,2020,Drama,965,3.718,10633456,615643
+215499,Sincerely Louis C.K.,2020,Comedy,73,3.719,12087624,689643
 215525,Artemis Fowl,2020,Adventure|Children|Fantasy|Sci-Fi,228,1.969,3089630,475430
 215527,The Half of It,2020,Comedy|Romance,354,3.49,9683478,597219
+215553,Misbehaviour,2020,Drama,48,3.208,9148706,567965
 215623,Mortal Kombat Legends: Scorpion’s Revenge,2020,Action|Adventure|Animation|Fantasy,110,3.15,9580138,664767
 215683,The Willoughbys,2020,Animation|Children|Comedy,134,2.925,5206260,560044
 215685,Bad Trip,2020,Comedy,221,3.36,9684220,578908
 215711,The Sputnik,2020,Drama|Sci-Fi|Thriller,217,3.081,11905962,594718
 215763,1BR,2019,Drama|Horror|Thriller,107,3.121,7541106,611605
+215911,Beastie Boys Story,2020,Documentary,63,3.389,11615290,664416
+215947,TFW NO GF,2020,Documentary,30,2.733,11602648,664302
+215951,The Wretched,2020,Horror,82,2.878,8305806,605804
+216007,Dangerous Lies,2020,Thriller,48,2.5,10183816,689723
+216107,A Secret Love,2020,Documentary,39,3.41,3260524,687156
 216167,365 Days,2020,Drama|Romance,131,2.397,10886166,664413
+216302,Time to Hunt,2020,Crime|Sci-Fi|Thriller,32,3.188,11777040,571785
+216338,Jerry Seinfeld: 23 Hours To Kill,2020,Comedy,61,2.803,12117854,696000
+216366,Becoming,2020,Documentary,48,2.698,12221748,699280
 216402,The King of Staten Island,2020,Comedy|Drama,714,3.527,9686708,579583
+216408,Spaceship Earth,2020,Documentary,33,3.53,11394188,653575
+216671,Have a Good Trip: Adventures in Psychedelics,2020,Documentary,99,3.268,12133722,673175
 216745,The Wrong Missy,2020,Comedy|Romance,298,2.644,9619798,582596
 216817,Scoob!,2020,Adventure|Animation|Children|Comedy|Mystery,206,2.493,3152592,385103
+216859,Inheritance,2020,Drama|Mystery|Thriller,89,2.618,7923220,602147
+216881,Capone,2020,Crime|Drama,78,2.353,6199572,429422
 216937,Da 5 Bloods,2020,Drama|War,384,3.236,9777644,581859
 216963,Possessor,2020,Horror|Sci-Fi|Thriller,465,3.455,5918982,435615
+217079,Patton Oswalt: I Love Everything,2020,Comedy,46,2.598,12146952,696575
+217119,The Painter and the Thief,2020,Documentary,31,3.581,11296058,654170
 217146,The Lovebirds,2020,Action|Comedy|Romance,283,3.007,8851668,576156
 217465,Tenet,2020,Action|Thriller,4332,3.586,6723592,577922
+217469,Hannah Gadsby: Douglas,2020,Comedy,88,3.415,10332256,638706
 217629,Crip Camp: A Disability Revolution,2020,Documentary,108,3.782,8923484,653725
 217655,Hamilton,2020,Drama,1908,3.785,8503618,556574
 217899,7500,2019,Drama|Thriller,138,3.181,6436726,509585
+217903,The Last Days of American Crime,2020,Action|Crime|Thriller,37,2.284,1552211,339095
 217905,Shirley,2020,Drama|Thriller,110,3.095,8430598,547017
 217913,Becky,2020,Action|Thriller,102,2.902,10314450,601844
+217929,Mortal,2020,Action|Adventure|Fantasy,50,2.89,5715066,489326
+217959,The High Note,2020,Comedy|Drama|Romance,46,3.185,9308382,606679
 218091,"Yes, God, Yes",2019,Drama,185,3.151,8949056,527660
+218503,Dave Chappelle: The Kennedy Center Mark Twain Prize,2020,Comedy,33,3.379,11569640,662059
 218525,Peninsula,2020,Action|Horror|Thriller,161,2.925,8850222,581392
 218537,Palm Springs,2020,Comedy,3024,3.882,9484998,587792
+218653,You Should Have Left,2020,Horror|Mystery,94,2.66,8201852,514593
 218657,A Whisker Away,2020,Animation|Drama|Fantasy|Romance,105,3.276,11958344,667520
+218679,Disclosure: Trans Lives On Screen,2020,Documentary,62,3.661,8637504,653610
+218701,Looks That Kill,2020,Comedy|Drama|Romance,35,2.9,8179470,610290
+218715,Lost Bullet,2020,Action|Crime|Thriller,50,2.91,10456740,706503
+218733,Feel the Beat,2020,Comedy|Drama,33,3.045,10714856,707886
+218743,Force of Nature,2020,Action|Drama,48,2.354,10308928,619592
 218867,Ava,,Action|Crime|Drama|Mystery|Thriller,278,2.871,8784956,539885
+218991,Superman: Man of Tomorrow,2020,Action|Animation|Sci-Fi,56,2.768,11079116,618354
 218997,Irresistible,2020,Comedy|Drama,131,2.912,9076562,595148
+219003,Athlete A,2020,Crime|Documentary,94,3.697,11905462,684700
 219015,Eurovision Song Contest: The Story of Fire Saga,2020,Comedy,628,3.167,8580274,531454
 219059,Archive,2020,Sci-Fi,238,3.317,6882604,606234
 219392,Relic,2020,Drama|Horror,213,3.155,9072352,539181
+219430,The F**k-It List,2020,Comedy,32,2.781,8145202,598133
 219444,The Outpost,2020,Action|Drama|War,186,3.47,3833480,531876
+219669,Jim Jefferies: Intolerant,2020,Comedy,43,3.43,12588160,718831
+219705,She Dies Tomorrow,2020,Thriller,79,2.551,11614912,664297
 219726,The Old Guard,2020,Action|Fantasy,982,3.262,7556122,547016
+219812,Dating Amber,2020,Comedy|Drama,56,3.732,7886936,635918
+219848,Tesla,2020,Drama,72,2.333,5259822,517412
 219994,The Father,2020,Drama,1153,3.999,10272386,600354
+220052,Desperados,2020,Comedy|Romance,30,2.733,1545304,706510
+220170,Psych 2: Lassie Come Home,2020,Action|Comedy|Crime,51,3.088,9792884,582218
+220224,Tread,2020,Documentary,34,3.397,5807330,576560
 220362,Uncle Frank,2020,Drama,129,3.562,11327514,634544
 220380,The Green Knight,,Drama|Fantasy|Romance,923,3.504,9243804,559907
+220518,Follow Me,2020,Horror,33,2.848,8160834,606625
 220528,Twelve Angry Men,1954,Drama,449,4.286,0122737,269981
+220540,The Silencing,2020,Action|Crime|Thriller,99,2.949,7149730,603119
+220542,A Nice Girl Like You,2020,Comedy|Romance,30,2.433,3278540,718840
 220792,Project Power,2020,Action|Crime|Sci-Fi,524,2.951,7550000,605116
 220854,The Kissing Booth 2,2020,Comedy|Romance,151,2.45,9784456,583083
+220920,Amulet,2020,Horror,34,2.382,8332802,653615
 220922,The Rental,2020,Horror|Thriller,183,2.855,10003008,587496
+221090,Hard Kill,2020,Action|Thriller,33,1.894,11656172,724989
 221160,Spree,2020,,106,3.222,11394332,653598
+221164,Ghosts of War,2020,Fantasy|Horror|Thriller|War,37,2.77,6508228,608195
+221176,Voces,2020,,35,2.871,11750282,726208
+221196,The Speed Cubers,2020,Documentary,50,3.69,12038300,720748
+221234,Black Is King,2020,,32,2.234,12607910,719643
 221244,Kajillionaire,2020,Crime|Drama,269,3.459,8143990,541305
 221246,An American Pickle,2020,Comedy,258,2.919,9059704,628917
+221296,Last and First Men,2020,Documentary,45,3.478,8015444,566038
+221390,Summerland,2020,Drama|War,39,3.397,6841122,523977
 221396,Host,2020,Horror,291,3.323,12749596,723072
+221454,The Vigil,2020,Horror,45,2.844,10793644,621707
 221488,Ammonite,2020,Drama|Romance,117,3.094,7983894,568467
 221548,On the Rocks,,Comedy|Drama,223,3.103,9606374,575417
+221564,Unbreakable Kimmy Schmidt: Kimmy vs. the Reverend,2020,Comedy,36,3.431,10324166,683287
 221576,Enola Holmes,,Drama|Mystery,1176,3.347,7846844,497582
+221632,Words on Bathroom Walls,2020,Drama,67,3.545,8045906,523781
+221660,Work It,2020,Comedy,36,2.722,10276470,612706
+221690,The Tax Collector,2020,Action|Crime|Drama|Thriller,45,2.322,8461224,531499
 221850,#Alive,2020,Action|Horror|Thriller,224,3.31,10620868,614696
+221880,I Used to Go Here,2020,Comedy|Drama|Romance,52,2.654,10887902,664301
 221886,Shiva Baby,2020,,304,3.567,11317142,664300
+221953,Deep Blue Sea 3,2020,Action|Horror|Sci-Fi,31,2.306,11946300,703745
 222011,Greenland,2020,Action|Sci-Fi|Thriller,457,3.258,7737786,524047
+222131,The Secret Garden,2020,Children|Drama|Fantasy,40,3.225,2702920,521034
 222137,The Devil All the Time,2020,Crime|Drama|Thriller,641,3.423,7395114,499932
 222356,Unhinged,2020,Thriller,196,3.008,10059518,625568
+222414,Silk Road,2020,Crime|Drama|Thriller,42,3.048,7937254,579051
 222455,Bill & Ted Face the Music,2020,Adventure|Comedy|Sci-Fi,392,3.043,1086064,501979
 222477,Wonder Woman 1984,2020,Action|Adventure|Fantasy,1188,2.477,7126948,464052
+222561,Chemical Hearts,2020,Drama|Romance,59,2.856,5843876,621013
+222591,Critical Thinking,2020,Drama,30,3.183,7870102,665877
 222593,Death on the Nile,2020,Crime|Drama|Mystery|Thriller,687,3.127,7657566,505026
+222611,Cuties,2020,Comedy|Drama,62,2.331,9196192,582885
+222647,The Sleepover,2020,Action|Children,45,2.744,10888708,626393
+222713,The One and Only Ivan,2020,Children|Comedy|Drama,40,2.738,3661394,508570
 222907,The Babysitter: Killer Queen,2020,Comedy|Horror,204,3.029,11024272,623491
+222913,Worth,2020,,65,3.4,8009744,649394
+222949,Summer of 85,2020,Drama,51,3.618,10457128,659959
+223005,Phineas and Ferb The Movie: Candace Against the Universe,2020,Animation|Children|Comedy|Sci-Fi,35,2.814,1817232,594328
 223027,Class Action Park,2020,Documentary,116,3.457,11015214,634233
 223204,The French Dispatch,2020,Comedy|Drama|Romance,1248,3.621,8847712,542178
+223222,The War with Grandpa,2020,Children|Comedy,74,2.743,4532038,425001
+223296,Freaks: You're One of Us,2020,Drama|Fantasy,30,2.483,12875782,658777
+223464,The Owners,2020,Thriller,43,2.779,9806370,659986
+223570,Made in Abyss: Dawn of the Deep Soul,2020,Adventure|Animation|Drama|Fantasy|Mystery|Sci-Fi,46,3.761,10068916,573730
+223594,"Love, Guaranteed",2020,Comedy|Romance,77,2.662,11100856,644090
 223638,Feels Good Man,2020,Documentary,106,3.542,11394182,653578
+223826,The Broken Hearts Gallery,2020,Comedy|Romance,56,3.062,2140571,616251
+223830,Unpregnant,2020,Drama,54,3.074,10556022,632666
 223876,My Octopus Teacher,2020,Documentary,788,3.863,12888462,682110
+223910,Fried Barry,2020,Comedy|Horror|Sci-Fi,32,3.188,9102084,718558
+223918,Shithouse,2020,Comedy|Drama|Romance,71,3.627,11618536,637053
 223944,The Social Dilemma,2020,Documentary|Drama,1004,3.637,11464826,656690
 223988,Antebellum,2020,Horror,107,2.864,10065694,627290
 224028,Save Yourselves!,2020,Comedy|Sci-Fi,107,2.991,7873348,653569
 224032,Rebecca,2020,Drama|Mystery|Romance|Thriller,130,2.846,2235695,505379
 224052,Wolfwalkers,2020,Adventure|Animation|Drama,626,3.904,5198068,441130
+224202,Apples,2020,Comedy|Drama,36,3.194,10110614,652156
+224206,The Human Voice,2020,Drama,33,3.424,11760792,671577
 224208,"Quo vadis, Aida?",2020,Drama|War,108,3.94,8633462,728118
+224212,Rent-A-Pal,2020,Horror|Thriller,47,2.851,12274228,707408
 224220,Freaky,2020,Comedy|Horror|Thriller,341,3.198,10919380,551804
 224262,Love and Monsters,2020,Adventure,741,3.453,2222042,590223
 224264,Connected,2020,Adventure|Animation|Children|Comedy|Sci-Fi,1061,3.686,7979580,501929
 224266,Hubie Halloween,2020,Comedy,294,2.451,10682266,617505
+224268,Clouds,2020,Drama|Romance,37,3.568,6473066,630566
 224276,Over the Moon,2020,Adventure|Animation|Children|Comedy|Fantasy|Sci-Fi,138,3.065,7488208,560050
 224280,No Time to Die,2020,Action|Adventure|Mystery|Thriller,1689,3.482,2382320,370172
 224324,Synchronic,2019,Horror|Sci-Fi,308,3.034,9016974,549294
 224338,Pieces of a Woman,2020,Drama,160,3.378,11161474,641662
+224463,Alone,2020,Thriller,86,3.105,7711170,509635
+224545,American Pie Presents: Girls' Rules,2020,Comedy,68,2.11,11771594,660982
+224639,Mandibles,2020,Comedy|Fantasy,32,3.656,10375106,638965
+224641,The World to Come,2020,Drama,32,2.984,9738716,506281
+224675,The Nest,2020,Drama,80,3.219,8338762,545237
+224709,The Paramedic,2020,Drama|Thriller,43,2.849,11127690,701175
+224781,Run Hide Fight,2020,Action|Thriller,55,3.264,11456054,629017
 224943,I Care a Lot,2020,Drama|Thriller,735,3.227,9893250,601666
+224959,Nobody Sleeps in the Woods Tonight,2020,Horror,30,2.483,11240506,681019
 224983,The Croods: A New Age,2020,Adventure|Animation|Children|Fantasy,201,3.266,2850386,529203
 225145,Nomadland,2020,Drama,1192,3.599,9770150,581734
 225165,His House,2020,Horror|Thriller,255,3.28,8508734,575774
 225169,American Murder: The Family Next Door,2020,Documentary|Mystery,111,3.473,12987894,743601
+225171,Scare Me,2020,Horror,44,3.0,10126434,653643
 225173,Soul,2020,Adventure|Animation|Children|Comedy|Fantasy,4486,3.912,2948372,508442
+225221,Dick Johnson Is Dead,2020,Documentary,86,3.424,11394180,653574
+225263,2067,2020,Sci-Fi|Thriller,72,2.653,1918734,528085
+225289,Vampires vs. the Bronx,2020,Comedy|Horror,59,2.576,8976576,567971
+225485,The Boys in the Band,2020,Drama,80,3.25,10199914,597156
 225565,Spontaneous,2020,Fantasy|Sci-Fi,135,3.259,5774062,604578
 225625,Borat Subsequent Moviefilm,2020,Comedy,1420,3.289,13143964,740985
+225709,A Call to Spy,2020,Drama|Thriller|War,43,3.488,7698468,589612
 225758,David Attenborough: A Life on Our Planet,2020,Documentary,384,4.018,11989890,664280
+225762,The Woman Who Ran,2020,Drama,31,3.29,11697690,662401
 225776,Titane,,,368,3.31,10944760,630240
+225788,The Doorman,2020,Action|Thriller,31,2.565,6222118,737568
+225912,Black Box,2020,Horror|Sci-Fi|Thriller,96,3.214,12298506,716258
+225918,Jiu Jitsu,2020,Action|Sci-Fi,58,1.578,9624766,590706
 225920,Fatman,2020,Action|Comedy,148,2.909,10310140,602211
 225970,Mank,2020,Drama,482,3.229,10618286,614560
 225984,Another Round,2020,Drama,1375,3.806,10288566,580175
+225986,Books of Blood,2020,Horror|Sci-Fi,39,2.667,11242218,715123
 225998,The Wolf of Snow Hollow,2020,Horror|Thriller,162,3.046,11140488,652004
+226024,The Forty-Year-Old Version,2020,Comedy|Drama,38,3.539,10642834,620897
+226046,Come True,2020,Horror|Sci-Fi,77,3.149,7026488,515454
 226202,Free Guy,2020,Action|Adventure|Comedy|Sci-Fi,2130,3.472,6264654,550988
+226206,Batman: Death in the Family,2020,Action|Animation,31,2.984,12794046,618353
+226258,The Mole,2020,Documentary,46,4.043,13243898,751490
 226270,The Trial of the Chicago 7,2020,Drama|Thriller,2122,3.844,1070874,556984
 226280,PG (Psycho Goreman),2020,Sci-Fi,142,3.165,11252440,670428
 226574,Honest Thief,2020,Action|Crime|Drama|Thriller,208,3.12,1838556,553604
 226580,The Kid Detective,2020,Comedy|Drama,173,3.575,8980602,720755
+226588,I Am Greta,2020,Documentary,65,2.138,10394738,728123
+226594,Time,2020,Documentary,42,3.429,11416746,653729
 226626,Nine Days,2020,Drama|Fantasy,104,3.721,10451852,607430
+226644,The Mortuary Collection,2020,Fantasy|Horror,54,3.194,7781432,524216
+226678,David Byrne's American Utopia,2020,Documentary,79,3.797,11874226,668800
 226680,Shadow in the Cloud,2020,Action|Drama|Horror|War,138,2.717,9691136,675327
+226692,Nocturne,2020,Horror|Mystery|Thriller,42,3.286,11044858,643550
 226698,Monster Hunter,2020,Action|Adventure|Fantasy,224,2.592,6475714,458576
+226704,Undine,2020,Drama|Fantasy|Romance,35,3.1,11617052,615761
+226720,The Craft: Legacy,2020,Drama|Fantasy|Horror,47,2.426,4685762,590995
+226746,Cadaver,2020,Drama|Horror|Thriller,43,2.849,11284280,692969
 226758,The Witches,2020,Adventure|Children|Comedy|Fantasy|Horror,163,2.635,0805647,531219
 226886,The Empty Man,2020,Crime|Drama|Horror,174,3.118,5867314,516632
+226888,The Dark and the Wicked,2020,Horror,94,2.931,10229558,680593
+227000,The Comeback Trail,2020,Action|Comedy,34,2.735,5420210,650783
 227002,Let Him Go,2020,Crime|Drama|Thriller,106,3.137,9340860,596161
+227256,Night in Paradise,2020,Crime,40,3.412,12792418,606523
 227258,The Midnight Sky,2020,Drama|Fantasy|Sci-Fi,350,2.751,10539608,614911
 227496,Holidate,2020,Comedy|Romance,288,2.95,9866072,615665
+227526,The SpongeBob Movie: Sponge on the Run,2020,Adventure|Animation|Children|Comedy|Fantasy,87,2.707,4823776,400160
+227618,Spell,2020,Horror|Thriller,41,3.049,10736580,621151
+227626,New Order,2020,Drama,35,3.371,12474056,575446
+227688,Come Play,2020,Horror,48,2.823,8004664,571384
+227703,Secrets of the Saqqara Tomb,2020,Documentary,33,3.121,13150630,753583
 227877,Zola,2020,Drama,122,3.357,5439812,539565
+228059,Operation Christmas Drop,2020,Children|Comedy|Romance,37,2.568,13236566,738646
 228099,Firefly,2002,Action|Adventure|Sci-Fi|Western,922,4.176,0303461,756498
 228563,News of the World,2020,Drama|Western,421,3.457,6878306,581032
+228855,The Life Ahead,2020,Drama,40,3.25,10627584,667869
+228861,I'm Your Woman,2020,Drama,38,3.145,10243992,643612
 228863,Hillbilly Elegy,2020,Drama,179,3.221,6772802,592984
+228881,In & Of Itself,2020,Documentary,70,3.871,11916302,681459
+228899,Ludo,2020,Comedy|Crime,33,3.258,7212754,658412
 229037,Ma Rainey's Black Bottom,2020,Drama,280,3.364,10514222,615667
+229119,Rifkin's Festival,2020,Comedy|Romance,32,3.125,8593904,606876
+229125,The Mole Agent,2020,Documentary,63,3.683,11394298,653756
+229397,The Princess Switch: Switched Again,2020,Children|Comedy|Drama|Romance,46,2.533,11199410,643882
 229431,The White Tiger,2020,Drama,296,3.519,6571548,628534
+229443,Superintelligence,2020,Action|Comedy,81,2.741,7178640,521007
 229483,One Night in Miami...,2020,Drama,197,3.33,10612922,661914
+229547,Jingle Jangle: A Christmas Journey,2020,Children|Fantasy,75,2.807,7736496,622855
+229701,Lapsis,2020,Sci-Fi,39,3.179,11540272,665888
 229797,Happiest Season,2020,Comedy|Romance,278,3.207,8522006,520172
+229955,The Lego Star Wars Holiday Special,2020,Adventure|Animation|Children|Comedy|Sci-Fi,40,2.912,12885438,732670
 230039,The Christmas Chronicles: Part Two,2020,Adventure|Children|Fantasy,104,2.625,11057644,654028
+230111,My Salinger Year,2020,Drama,34,3.191,2222052,619594
 230183,The Call,2020,Mystery|Thriller,134,3.414,10530176,575604
 230231,Black Bear,2020,Drama,171,3.316,9601220,624788
+230709,Wild Mountain Thyme,2020,Drama|Romance,41,2.951,6842770,628333
+230723,If Anything Happens I Love You,2020,Animation|Drama,96,3.594,11768948,713776
+230807,We Can Be Heroes,2021,Action|Children|Fantasy,52,2.327,10600398,615677
 230813,The Prom,2020,Comedy|Romance,125,2.72,10161886,611213
 231057,The Dig,2021,Drama,390,3.501,3661210,532865
+231147,Godmothered,2020,Children|Comedy|Fantasy,44,2.58,11681250,662546
+231181,Penguin Bloom,2021,Drama,31,3.258,6317656,618416
+231291,The Bee Gees: How Can You Mend a Broken Heart,2020,Documentary,53,3.811,9850386,730009
 231413,Demon Slayer the Movie: Mugen Train,2020,Action|Adventure|Animation|Drama|Fantasy,195,3.81,11032374,635302
+231471,Dear Comrades,2020,Drama,31,3.355,10796286,587609
+231527,Monsters of Man,2020,Sci-Fi,44,2.83,6456326,733317
 231701,Kill Bill: The Whole Bloody Affair,2011,Action|Crime,254,4.128,6019206,414419
+231833,Little Fish,2021,Drama|Romance|Sci-Fi,51,3.706,9735470,586791
+231835,Some Kind of Heaven,2020,Comedy|Documentary|Drama,36,3.361,11358166,638741
+231971,Let Them All Talk,2020,Comedy|Drama,72,3.09,10808832,623856
 232017,Rose Island,2020,Adventure|Comedy|Drama,117,3.603,10287954,636565
 232131,The Marksman,2021,Action|Thriller,111,2.919,6902332,634528
+232577,The Last Blockbuster,2020,Documentary,59,3.212,8704802,694681
+232731,Breach,2020,Action|Sci-Fi,38,1.684,9820556,651571
+232829,Anything for Jackson,2020,Horror,46,3.065,12137964,734353
+232847,Skylines,2020,Action|Sci-Fi,34,2.397,9387250,560144
+233083,Zappa,2020,Documentary,33,3.727,4881578,353047
+233095,Palmer,2021,Drama,82,3.457,6857376,458220
 233171,Death to 2020,2020,Comedy,266,3.165,13567480,773655
+233477,Land,2021,Drama,42,3.476,10265034,598896
 233555,The Little Things,2021,Crime|Thriller,392,3.05,10016180,602269
+233573,Four Good Days,2020,Drama,44,3.477,10344522,641960
 233661,The Courier,2021,Drama|Thriller,565,3.68,8368512,522241
+233689,French Exit,2021,Comedy|Drama,43,3.279,10279362,599960
 233953,The Woman in the Window,,Crime|Mystery|Thriller,303,2.835,6111574,520663
+233967,Hunter Hunter,2020,Horror|Thriller,40,3.225,2226162,759902
 233993,Judas and the Black Messiah,2021,Drama,758,3.707,9784798,583406
+233997,The Minimalists: Less Is Now,2021,Documentary,45,2.9,13583144,774054
 234257,The Dry,2021,Crime|Drama|Thriller,129,3.384,5144174,567797
+234536,Meander,2020,Drama|Horror|Sci-Fi,38,2.566,5752192,523936
+234957,The Killing of Two Lovers,2021,Drama,33,3.47,10702148,653712
+234991,The Dissident,2020,Documentary,44,3.648,11382384,653746
+235099,Locked Down,2021,Comedy|Crime|Drama,54,2.463,13061914,741228
+235117,Vicious Fun,2020,Comedy|Horror,39,3.051,11778118,728054
+235293,Batman: Soul of the Dragon,2021,Action|Adventure|Animation|Crime|Fantasy,49,2.735,12885852,732450
+235295,Wrong Turn,2021,Horror|Thriller,98,2.867,9110170,630586
 235301,The Mauritanian,2021,Drama,286,3.698,4761112,644583
+235321,The Paper Tigers,2020,Action|Comedy,40,3.2,6060444,731738
 235435,Malcolm & Marie,2021,Drama|Romance,118,2.949,12676326,722913
+235471,Cherry,2021,Crime|Drama|Thriller,91,3.297,9130508,544401
 235509,Outside the Wire,2021,Action|Sci-Fi|Thriller,209,2.828,10451914,775996
+235577,Blithe Spirit,2020,Comedy|Fantasy|Romance,34,3.029,10334148,644831
+235595,Assassins,2020,Documentary,33,3.758,11394276,653740
+235799,Fear of Rain,2021,Drama|Horror|Thriller,38,3.25,10037014,599281
+236117,Pleasure,2021,Drama,95,2.874,8550054,592695
+236119,The Truffle Hunters,2020,Documentary,41,3.585,11394318,653762
+236135,Persian Lessons,2020,Drama|War,32,3.828,9738784,581577
+236209,The United States vs. Billie Holiday,2021,Drama,55,2.718,8521718,566076
+236309,Bloody Hell,2021,Comedy|Horror,38,3.329,9772374,696822
+236947,Bliss,2021,Drama|Romance|Sci-Fi,99,2.803,10333426,613911
+236989,In the Earth,2021,Horror,55,2.955,13429362,748853
 236991,CODA,2021,Drama,915,3.915,10366460,776503
 236995,"Summer Of Soul (…Or, When The Revolution Could Not Be Televised)",2021,Documentary,129,3.744,11422728,776527
+237119,Finding 'Ohana,2021,Action|Adventure|Children|Comedy,31,2.855,10332588,644092
 237227,Raya and the Last Dragon,2021,Action|Adventure|Animation|Children|Fantasy,886,3.414,5109280,527774
+237240,Supernova,2020,Drama,52,3.308,11169050,642208
+237242,Eight for Silver,2021,Horror,43,2.872,9907782,630392
+237262,Below Zero,2021,Action|Crime|Thriller,57,3.079,9845564,587996
 237372,Coming 2 America,2021,Children|Comedy,302,2.412,6802400,484718
+237953,Burrow,2020,Animation|Children,30,3.383,13167288,747059
 237964,Space Sweepers,2021,Action|Adventure|Drama|Fantasy|Sci-Fi,205,3.222,12838766,581389
+238036,Earwig and the Witch,2020,Animation|Children|Fantasy,34,2.618,12441478,683127
+239040,Framing Britney Spears,2021,Documentary,67,3.119,12673718,795446
+239254,Mass,2021,,70,3.793,11389748,423333
+239256,Prisoners of the Ghostland,2021,Action|Comedy|Horror|Sci-Fi|Thriller|Western,72,2.257,6372694,523638
+239258,Together Together,2021,Comedy,59,3.424,11285280,776515
+239262,Passing,2021,Drama|Thriller,86,3.436,8893974,541524
+239316,Can't Get You Out of My Head: An Emotional History of the Modern World,2021,Documentary,49,4.184,13973190,789964
 239424,To All the Boys: Always and Forever,2021,Comedy|Drama|Romance,156,2.978,10676012,614409
 239428,Barb and Star Go to Vista Del Mar,2021,Comedy,166,3.063,3797512,595813
 239484,The Vault,2020,Action|Thriller,108,3.245,9742794,630004
+239486,Red Dot,2021,Drama|Thriller,39,2.679,11307814,649087
 239490,The Map of Tiny Perfect Things,2021,Comedy|Drama|Fantasy|Romance,247,3.553,11080108,672647
+240138,The Sparks Brothers,2021,Documentary,54,3.407,8610436,776485
+240224,SAS: Red Notice,2021,Action|Thriller,58,2.784,4479380,595743
 240270,Willy's Wonderland,2021,Action|Comedy|Horror|Thriller,198,2.783,8114980,643586
+240296,On the Count of Three,2021,Comedy|Drama,53,3.5,11160650,776512
+240338,Long Story Short,2021,Comedy|Fantasy|Romance,34,3.324,10896634,763532
+240420,How It Ends,2021,Comedy,30,2.617,13648228,776559
 240452,Mortal Kombat,2021,Action|Adventure|Fantasy,677,2.827,0293429,460465
+240682,Drishyam 2,2021,Drama|Thriller,32,3.875,12361178,706872
 241032,Tom & Jerry,2021,Adventure|Children|Comedy,125,2.34,1361336,587807
 241272,Nobody,2021,Action|Crime|Thriller,1695,3.687,7888964,615457
+241294,Made You Look: A True Story About Fake Art,2020,Documentary,35,3.5,11994750,693906
+241518,Flora & Ulysses,2021,Adventure|Children|Comedy|Fantasy,33,2.848,8521736,621876
+241780,Crisis,2021,Crime|Drama|Thriller,31,3.097,9731682,580532
+241784,Cosmic Sin,2021,Action|Sci-Fi,51,1.598,11762434,681887
+241800,Language Lessons,2021,Drama,40,3.65,14031338,795530
+241872,Billie Eilish: The World's a Little Blurry,2021,Documentary,45,3.311,11459366,654754
 241960,Moxie,2021,Comedy|Drama,110,3.205,6432466,583689
+242062,Wheel of Fortune and Fantasy,2021,Drama,54,3.5,14034966,795811
 242204,Riders of Justice,2020,Action|Comedy|Drama,401,3.733,11655202,663870
+242222,Justice Society: World War II,2021,Action|Animation|Fantasy|War,36,2.667,13804084,736069
+242254,Breaking News in Yuba County,2021,Comedy|Crime|Drama|Thriller,42,2.976,7737640,556867
+242400,Us Again,2021,Animation,37,3.311,14062858,779047
+242772,Happily,2021,Comedy|Romance,36,2.847,9849004,673319
 242774,Black Widow,2021,Action|Adventure|Drama|Thriller,1609,3.172,3480822,497698
 242778,Voyagers,2021,Sci-Fi|Thriller,109,2.858,9664108,597890
 242894,Godzilla vs. Kong,2021,Action|Sci-Fi,857,2.978,5034838,399566
 242906,The Unbearable Weight of Massive Talent,2021,Comedy,713,3.438,11291274,648579
+242942,The Unholy,2021,Horror,70,2.836,9419056,632357
 243208,Yes Day,2021,Children|Comedy,102,2.877,8521876,638597
+243470,The Block Island Sound,2020,Horror|Sci-Fi,32,2.906,8747160,731740
+243586,Operation Varsity Blues: The College Admissions Scandal,2021,Crime|Documentary,51,3.529,14111734,799555
 243642,Zack Snyder's Justice League,2021,Action|Adventure|Fantasy|Sci-Fi,1156,3.46,12361974,791373
 244172,Blonde,,Drama,133,2.534,1655389,301502
 244178,The Northman,,Adventure|Drama|Thriller,1206,3.544,11138512,639933
 244334,Wrath of Man,2021,Action|Crime,861,3.514,11083552,637649
+244368,Seaspiracy,2021,Documentary,81,3.549,14152756,801058
 244492,Wish Dragon,2021,Animation|Children|Comedy|Fantasy,124,3.556,5562070,550205
 244906,Spiral: From the Book of Saw,2021,Horror|Mystery|Thriller,175,2.326,10342730,602734
+244908,Peter Rabbit 2: The Runaway,2021,Adventure|Children|Comedy,41,2.683,8376234,522478
+245136,The Fallout,2021,Drama,98,3.536,11847410,795514
+245140,Concrete Cowboy,2020,Drama|Western,37,3.203,8846176,621954
+245258,Major Grom: Plague Doctor,2021,Action|Adventure,48,3.031,7601480,529106
+245344,Bad Luck Banging or Loony Porn,2021,Comedy|Drama,69,3.196,14033502,790496
+245452,Two Distant Strangers,2020,,69,3.138,13472984,787428
 245812,Thunder Force,2021,Action|Comedy|Fantasy,246,2.199,10121392,615678
+245816,Caveat,2020,Horror,43,3.302,7917178,744746
 245902,Those Who Wish Me Dead,2021,Action|Drama|Thriller,196,2.893,3215824,578701
+246224,The Education of Fredrick Fitzell,2020,Drama|Mystery|Thriller,40,3.012,8372094,522406
+246402,Why Did You Kill Me?,2021,Crime|Documentary,30,2.767,14318430,810731
 246604,Evangelion: 3.0+1.0 Thrice Upon a Time,2021,Action|Animation|Drama|Sci-Fi,141,3.957,2458948,283566
+246846,The Year Earth Changed,2021,Documentary,33,3.848,14372240,811703
 247150,Stowaway,2021,Drama|Sci-Fi,285,3.005,9203694,559581
 247780,Tom Clancy's Without Remorse,2021,Action|Adventure|Thriller|War,197,2.797,0499097,567189
+247916,Things Heard & Seen,2021,Drama|Horror|Mystery|Thriller,69,2.703,10962368,631060
 247988,Luca,2021,Adventure|Animation|Children|Comedy|Fantasy,1216,3.638,12801262,508943
+248000,Limbo,2021,Drama,37,3.203,9138170,554371
+248012,22 vs. Earth,2021,Animation|Children|Comedy,42,3.179,14499632,811367
+248762,The Virtuoso,2021,Action|Crime|Thriller,32,2.953,4136456,808023
 248912,Army of the Dead,2021,Action|Horror|Thriller,631,2.723,0993840,503736
 249122,Oxygen,2021,Drama|Fantasy|Sci-Fi|Thriller,294,3.362,6341832,471498
+249536,Save Ralph,2021,Animation,30,3.667,14220316,810877
 249540,Cruella,2021,Comedy|Crime,1008,3.498,3228774,337404
 249964,F9,2021,Action|Crime|Thriller,403,2.737,5433138,385128
 250010,Bo Burnham: Inside,2021,Comedy,1602,3.944,14544192,823754
 250362,Censor,2021,Horror,137,3.157,10329614,663866
+250364,Tides,2021,Sci-Fi|Thriller,59,3.076,6506264,760873
 250494,Gunpowder Milkshake,2021,Action|Adventure|Thriller,238,2.939,8368408,574060
 250546,Friends: The Reunion,2021,Comedy|Documentary,233,3.219,11337862,691179
+250852,Plan B,2021,Comedy,57,3.456,13172796,743599
 250968,In The Heights,2021,Drama|Romance,386,3.455,1321510,467909
 251086,The Suicide Squad,2021,Action|Adventure|Crime|Fantasy,1708,3.458,6334354,436969
 251234,The Conjuring: The Devil Made Me Do It,2021,Horror|Mystery|Thriller,381,3.156,7069210,423108
+251388,Smiling Friends,2020,Animation|Comedy,36,3.903,12074628,689588
+251396,8:46,2020,Comedy,42,3.94,12498618,714842
 251516,No Sudden Move,2021,Crime|Drama|Thriller,235,3.202,11525644,649409
 251606,Hitman's Wife's Bodyguard,2021,Action|Comedy|Thriller,389,3.032,8385148,522931
+251662,Awake,2021,Action|Adventure|Drama|Sci-Fi|Thriller,71,2.641,10418662,615658
 251726,Stillwater,2021,Drama|Thriller,155,3.287,10696896,616651
 251738,Red Rocket,2021,,199,3.548,13453006,763329
+251794,The Misfits,2021,Action|Comedy|Crime,37,2.324,4876134,581644
+251900,The Forgotten Battle,2020,Drama|War,66,3.265,10521092,633515
 251922,Infinite,2021,Action|Sci-Fi|Thriller,200,2.642,6654210,581726
+252078,No Man of God,2021,Crime|Drama,35,3.386,13507778,716594
+252086,I'm Your Man,2021,Comedy|Romance|Sci-Fi,99,3.52,13087796,795813
 252180,Pig,2021,Drama|Thriller,810,3.591,11003218,635731
+252188,Gaia,2021,Drama|Fantasy|Horror,37,3.014,11881160,795853
+252212,Till Death,2021,Horror|Thriller,89,2.955,11804152,672741
 252214,Werewolves Within,2021,Comedy|Horror,116,2.966,9288692,800497
+252272,Fatherhood,2021,Children|Comedy|Drama,95,3.168,4733624,607259
+252360,"Batman: The Long Halloween, Part One",2021,Action|Animation|Crime|Mystery,93,3.457,14324650,736073
 252590,The Tomorrow War,2021,Action|Sci-Fi,860,3.12,9777666,588228
+252626,Good on Paper,2021,Comedy|Drama|Mystery|Romance|Thriller,49,2.561,8231668,823461
 252662,The Ice Road,2021,Action|Thriller,139,3.032,3758814,646207
+252706,Lansky,2021,Crime|Drama,37,3.0,5078852,693827
 252710,Attack On Titan,2013,Action|Adventure|Animation|Fantasy|Sci-Fi,283,4.118,2560140,845074
 252930,Old,2021,Mystery|Thriller,562,2.881,10954652,631843
 252932,Belle,2021,Animation|Drama|Sci-Fi,104,3.264,13651628,776305
+253126,America: The Motion Picture,2021,Action|Animation|Comedy|Fantasy,34,2.765,6733874,739542
+253128,The Boss Baby: Family Business,2021,Adventure|Animation|Children|Comedy,54,2.759,6932874,459151
 253130,The Forever Purge,2021,Action|Horror|Thriller,129,2.632,10327252,602223
 253138,Fear Street Part One: 1994,2021,Horror|Mystery,339,3.106,6566576,591273
+253234,Beckett,2021,Drama|Thriller,73,2.822,10230994,597433
 253332,Annette,2021,Drama|Romance,132,3.087,6217926,424277
 253498,Fear Street Part Two: 1978,2021,Horror,284,3.331,9701940,591274
+253536,Black Box,2021,Drama|Thriller,50,3.56,10341034,663260
+253616,Settlers,2021,Sci-Fi|Thriller,37,2.635,9373688,791568
 253618,Space Jam: A New Legacy,2021,Animation|Children|Comedy|Sci-Fi,286,1.879,3554046,379686
 253620,Escape Room: Tournament of Champions,2021,Action|Horror|Sci-Fi|Thriller,187,3.201,9844522,585216
 253690,The Worst Person in the World,2021,Comedy|Drama,678,3.773,10370710,660120
+253692,Bergman Island,2021,Drama,48,3.229,6910282,477044
+253772,The Deep House,2021,Horror,44,2.557,11686490,672582
+253826,"Josee, the Tiger and the Fish",2020,Animation|Drama|Romance,31,3.694,12879624,652837
+253906,A Classic Horror Story,2021,Horror,49,2.622,12877640,768334
 253960,Jolt,2021,Action,115,3.026,10228134,617502
 253972,Fear Street: 1666,2021,Drama|Fantasy|Mystery|Romance,246,3.262,9701942,591275
 253976,Reminiscence,2021,Mystery|Romance|Sci-Fi|Thriller,276,2.926,3272066,579047
+254072,The Duke,2021,Drama,64,3.594,11204094,645689
+254100,Roadrunner: A Film About Anthony Bourdain,2021,Documentary,40,3.7,14513892,642732
 254178,Lamb,2021,Drama|Mystery,193,3.301,9812474,788929
+254194,Memoria,2021,Drama,84,3.494,8399288,511819
 254238,Benedetta,2021,Drama|Romance,119,3.424,6823148,454527
+254338,Blue Bayou,2021,Drama,34,3.5,11121664,644089
 254394,Snake Eyes: G.I. Joe Origins,2021,Action|Adventure,101,2.743,8404256,568620
+254450,Kingdom: Ashin of the North,2021,Action|Drama|Fantasy|Horror|Thriller,41,3.476,13412252,845222
 254452,Blood Red Sky,2021,Action|Horror|Thriller,129,3.019,6402468,760883
 254460,Jungle Cruise,2021,Adventure|Children|Comedy|Fantasy,712,3.197,0870154,451048
+254514,The Devil's Light,2021,Horror|Thriller,40,2.7,9271672,676547
+254614,Val,2021,Documentary,73,3.212,14731254,834027
+254682,The Last Letter From Your Lover,2021,Drama|Romance,35,2.957,1893273,638449
+254684,"Woodstock 99: Peace, Love, and Rage",2021,Documentary,52,3.51,15004156,848562
 254718,The Protégé,2021,Action|Thriller,137,2.96,6079772,645788
 254720,The Card Counter,2021,Action|Drama|Thriller,249,3.165,11196036,643532
 254722,Cry Macho,2021,Drama|Thriller|Western,103,2.718,1924245,749274
 254724,The Many Saints of Newark,2021,Crime|Drama,176,2.949,8110232,524369
 254726,Dune,2021,Action|Adventure|Drama|Sci-Fi,5332,3.96,1160419,438631
+254744,"Batman: The Long Halloween, Part Two",2021,Action|Animation|Crime|Mystery,80,3.338,14402926,736074
+255279,The Last Mercenary,2021,Action|Comedy,34,2.632,12808182,729720
 255335,Shang-Chi and the Legend of the Ten Rings,2021,Action|Adventure|Fantasy,1853,3.489,9376612,566525
 255337,Venom: Let There Be Carnage,2021,Action|Sci-Fi,781,2.869,7097896,580489
+255339,Dear Evan Hansen,2021,Drama,90,2.656,9357050,567690
+255489,Nitram,2021,Crime|Drama,48,3.5,13694628,797457
+255639,Rurouni Kenshin: The Beginning,2021,Action|Adventure|Drama,31,3.532,11991748,672322
 255655,Candyman,2021,Horror|Thriller,319,3.113,9347730,565028
 255657,Don't Breathe 2,2021,Horror|Thriller,162,2.929,6246322,482373
+255699,The Novice,2021,Drama|Thriller,34,3.544,11131464,821427
+255881,Aftermath,2021,Crime|Drama|Horror|Thriller,39,2.833,10691162,763149
+256075,Vivo,2021,Animation|Children|Comedy,70,3.186,6338498,449406
+256325,The Kissing Booth 3,2021,Comedy|Romance,68,2.301,12783454,727745
+256369,Untold: Malice at the Palace,2021,Documentary,55,3.809,15085802,857497
+256393,The Trip,2021,Action|Comedy|Thriller,72,3.16,13109952,760747
 256567,Flee,2021,Animation|Documentary,112,4.0,8430054,680813
+256819,Respect,2021,Drama,58,3.302,2452150,592863
 257037,Drive My Car,2021,Drama,533,3.787,14039582,758866
+257251,Sweet Girl,2021,Action|Drama|Thriller,68,2.779,10731768,619297
 257281,The Tragedy of Macbeth,2021,Drama|Fantasy|Thriller|War,280,3.516,10095582,591538
+257379,OSS 117: From Africa with Love,2021,Action|Adventure|Comedy,33,2.894,7972012,604563
+257387,The Innocents,2021,Thriller,97,3.32,4028464,660942
+257581,The Medium,2021,Horror|Thriller,38,3.395,13446168,745881
+257585,Vortex,2021,Drama,40,3.45,14821150,807070
+257589,Compartment No. 6,2021,Drama,86,3.634,10262648,588182
 257595,The Witcher: Nightmare of the Wolf,2021,Action|Animation|Fantasy,182,3.39,11657662,666243
 257637,Kate,2021,Action|Thriller,263,3.141,7737528,597891
+257745,"Bob Ross: Happy Accidents, Betrayal & Greed",2021,Documentary,38,3.171,14539744,853354
 257751,Malignant,2021,Horror|Thriller,394,3.093,3811906,619778
+257805,Best Sellers,2021,Comedy|Drama,33,3.197,10339052,669659
+257953,He's All That,2021,Comedy|Romance,68,2.243,4590256,347626
+257969,Vacation Friends,2021,Comedy,86,3.041,3626476,653349
+258001,Beyond the Infinite Two Minutes,2020,Comedy|Sci-Fi,69,3.594,14500584,805627
 258451,Last Night in Soho,2021,Drama|Horror|Mystery|Thriller,861,3.443,9639470,576845
+258565,The Sadness,2021,Horror|Thriller,47,3.245,13872248,776797
 258575,Mad God,2021,Animation|Fantasy|Horror|Sci-Fi,160,3.466,15090124,846867
+258591,Afterlife of the Party,2021,Comedy|Drama|Fantasy|Romance,36,2.694,11742798,785457
+258637,The Voyeurs,2021,Thriller,76,3.118,11235772,645710
+258671,Cinderella,2021,Comedy|Fantasy|Romance,80,2.238,10155932,593910
 258857,Old Henry,2021,Western,175,3.649,12731980,785663
+258859,The Stronghold,2021,Crime|Thriller,35,3.486,10404944,637534
 258881,C'mon C'mon,2021,Drama,199,3.588,10986222,632617
 258929,The Guilty,2021,Crime|Drama|Thriller,460,3.191,9421570,567748
+259005,Silent Night,2021,Comedy|Crime|Drama,67,2.985,11628854,664574
 259035,Copshop,2021,Action|Crime|Thriller,105,3.129,5748448,738652
+259077,The Starling,2021,Comedy|Drama,38,2.776,5164438,468225
+259191,Queenpins,2021,Comedy|Crime,60,3.167,9054192,628914
+259199,Small Engine Repair,2021,Drama|Thriller,30,3.0,9789042,665896
 259265,Spencer,2021,Drama,283,3.184,12536294,716612
+259337,There's Someone Inside Your House,2021,Horror|Thriller,40,2.512,8150814,512025
+259575,Schumacher,2021,Documentary,64,3.469,10322274,855823
+259647,Nightbooks,2021,Children|Fantasy,37,2.716,10521144,739990
 259659,The Last Duel,2021,Drama,794,3.601,4244994,617653
 259665,Belfast,2021,Drama,356,3.471,12789558,777270
 259751,Parallel Mothers,2021,Drama,152,3.599,12618926,766798
+259835,Injustice,2021,Action|Animation|Fantasy|Sci-Fi,49,2.918,5012504,831405
 259859,The Eyes of Tammy Faye,2021,Drama,169,3.243,9115530,601470
+259891,V/H/S/94,2021,Horror,53,2.811,14867006,753453
 259919,The Alpinist,2021,Documentary,122,3.98,11790780,682587
+260037,Intrusion,2021,Thriller,37,2.73,5563324,785752
+260039,We're All Going to the World's Fair,2021,Drama|Horror,58,2.672,13648224,776501
+260175,My Son,2021,Crime|Drama|Romance|Thriller,31,3.0,13234058,750253
 260201,Boiling Point,2021,Drama|Thriller,162,3.71,11127680,807196
 260243,The Power of the Dog,2021,Drama|Western,841,3.444,10293406,600583
 260617,Licorice Pizza,2021,Drama,784,3.464,11271038,718032
+260647,No One Gets Out Alive,2021,Horror|Mystery|Thriller,37,2.878,13056008,740925
 260665,Eternals,2021,Action|Adventure|Fantasy|Sci-Fi,1022,2.894,9032400,524434
 260667,Encanto,2021,Adventure|Animation|Children|Fantasy,1539,3.601,2953050,568124
 260669,Halloween Kills,2021,Crime|Horror|Thriller,249,2.53,10665338,610253
+260705,Zone 414,2021,Mystery|Sci-Fi|Thriller,37,3.068,8545482,675319
+260895,The Addams Family 2,2021,Animation|Children|Comedy,56,2.67,11125620,639721
 260929,Dave Chappelle: The Closer,2021,Comedy,170,3.409,15523010,879540
 261131,King Richard,2021,Drama,738,3.678,9620288,614917
 261271,The Harder They Fall,2021,Western,171,3.284,10696784,618162
 261273,Ron's Gone Wrong,2021,Animation|Children|Comedy|Sci-Fi,146,3.425,7504818,482321
 261275,Ghostbusters: Afterlife,2021,Comedy|Fantasy,601,3.277,4513678,425909
+261435,Home Sweet Home Alone,2021,Children|Comedy,40,2.15,11012066,654974
+261595,The Beta Test,2021,Horror|Thriller,42,3.06,11738830,749645
+261687,The Velvet Underground,2021,Documentary,41,3.415,7230750,543836
 261705,"tick, tick...BOOM!",2021,Drama,564,3.643,8721424,537116
 261759,Red Notice,2021,Action|Comedy|Crime|Thriller,895,3.065,7991608,512195
 261809,Bones & All,,Drama|Horror|Romance,180,3.45,10168670,791177
+261839,The Electrical Life of Louis Wain,2021,Drama,81,3.444,10687506,617762
+261845,The Summit of the Gods,2021,Adventure|Animation|Mystery,41,3.854,7014378,712454
 261955,The Rescue,2021,Documentary|Thriller,152,4.072,9098872,680058
+262061,Night Teeth,2021,Action|Fantasy|Thriller,56,2.946,10763820,669671
 262129,Petite maman,2021,Drama|Fantasy,116,3.681,13204490,749004
+262655,Hypnotic,2021,Horror|Thriller,50,2.55,12383460,864873
 262721,Army of Thieves,2021,Action|Comedy|Thriller,220,3.22,13024674,796499
+262759,Paranormal Activity: Next of Kin,2021,Horror|Mystery,55,3.018,10515988,609972
 263005,West Side Story,2021,Crime|Drama|Romance,435,3.447,3581652,511809
 263007,Spider-Man: No Way Home,2021,Action|Adventure|Fantasy|Sci-Fi,3971,3.779,10872600,634649
 263009,The Matrix Resurrections,2021,Action|Adventure|Sci-Fi,1205,2.715,10838180,624860
+263047,Happening,2021,Drama,36,3.778,13880104,793998
+263149,The Good Boss,2021,Comedy,54,3.667,13066182,820722
+263403,A Hero,2021,Drama|Thriller,80,3.844,11777738,672208
 263405,Nightmare Alley,2021,Crime|Drama|Mystery,710,3.453,7740496,597208
 263407,Don't Look Up,2021,Comedy|Drama|Sci-Fi,2409,3.437,11286314,646380
 263481,Finch,2021,Adventure|Drama|Sci-Fi,351,3.362,3420504,522402
 263485,8-Bit Christmas,2021,Children|Comedy,106,3.189,11540284,802217
 263495,Love Hard,2021,Comedy|Romance,174,3.207,10752004,734265
+263865,Clifford the Big Red Dog,2021,Animation|Children|Comedy,46,2.707,2397461,585245
 263973,House of Gucci,2021,Crime|Drama,477,3.156,11214590,644495
 264135,The Hand of God,2021,Drama,190,3.584,12680684,722778
+264574,All My Friends Hate Me,2021,Comedy|Horror,46,3.152,9340892,821489
+264962,Mother/Android,2021,Sci-Fi|Thriller,57,2.754,13029044,739413
+265142,Robin Robin,2021,Adventure|Animation|Children,42,3.274,11332850,649928
 265148,Morbius,2022,Action|Horror|Sci-Fi,397,2.184,5108870,526896
+265150,The Humans,2021,Drama,50,3.11,10023286,588367
+265156,A Boy Called Christmas,2021,Adventure|Children|Fantasy,53,2.934,10187208,615666
 265204,Resident Evil: Welcome to Raccoon City,2021,Action|Horror|Sci-Fi,146,2.688,6920084,460458
+265328,Ciao Alberto,2021,Animation|Children|Comedy|Fantasy,32,3.484,15476620,876716
+265422,Single All the Way,2021,Comedy|Drama|Romance,57,2.868,14315756,810873
 265432,The Unforgivable,2021,Drama|Thriller,238,3.376,11233960,645886
 265460,The Black Phone,2022,Horror,570,3.31,7144666,756999
 265468,Being the Ricardos,2021,Drama,173,3.095,4995540,517088
+265534,14 Peaks: Nothing Is Impossible,2021,Documentary,83,3.819,14079374,890825
 265550,Sing 2,2021,Animation|Children|Comedy,213,3.35,6467266,438695
+265714,France,2021,Comedy|Drama,30,2.783,9714030,602334
+266008,South Park: Post Covid,2021,Animation|Comedy,94,3.532,15005868,874299
+266278,Munich: The Edge of War,2021,Drama|Thriller,84,3.417,7475578,760336
+266282,The Hating Game,2021,Comedy|Romance,89,3.213,8718158,603661
+266544,The 355,2022,Action|Thriller,93,2.656,8356942,522016
+266636,South Park: Post Covid: The Return of Covid,2021,Animation|Comedy,95,3.463,16375288,874300
+266640,Ascension,2021,Documentary,31,3.613,14505430,822138
+266786,Swan Song,2021,Drama|Sci-Fi,65,3.438,13207508,765245
 266788,The Lost Daughter,2021,Drama,288,3.448,9100054,554230
+266820,American Underdog,2021,Drama,46,3.152,11729298,673309
+267394,Louis C.K.: Sorry,2021,Comedy,40,3.75,16478030,917505
+267418,Jimmy Carr: His Dark Material,2021,Comedy,31,3.081,16259786,904263
+267424,Death to 2021,2021,Comedy,79,2.93,16301388,911068
+267434,Cyrano,2021,Drama|Romance,61,3.033,12889404,730047
 267456,The Whale,,Comedy|Drama,688,3.709,13833688,785084
+267458,The Tender Bar,2021,Drama,95,3.205,3108894,727293
+267470,Last Looks,2021,Action|Crime|Thriller,40,3.025,9244554,557946
 267654,Harry Potter 20th Anniversary: Return to Hogwarts,2022,Documentary,253,3.377,16116174,899082
 268642,The Batman,2022,Action|Crime|Drama,3340,3.673,1877830,414906
+268730,Against the Ice,2022,Adventure|Drama,47,3.319,13873302,836009
 268732,Scream,2022,Horror|Mystery|Thriller,416,3.077,11245972,646385
 268744,Hotel Transylvania: Transformania,2022,Adventure|Animation|Children|Comedy|Fantasy,111,2.838,9848626,585083
 268806,The House,2022,Animation|Comedy|Drama,150,3.243,11703050,926899
 269146,Fresh,2022,Horror|Thriller,248,3.29,13403046,787752
 269208,Living,2022,Drama,132,3.716,9051908,760099
 269226,Jackass Forever,2022,Action|Comedy|Documentary,303,3.19,11466222,656663
+269234,Resurrection,2022,Thriller,50,3.01,11540726,872497
 269256,After Yang,2021,Drama|Sci-Fi,179,3.492,8633464,585378
 269426,Emily the Criminal,2022,Crime|Drama|Thriller,336,3.423,15255876,862965
+269436,Something in the Dirt,2022,Comedy|Sci-Fi,49,3.02,14895716,843621
+269582,Dual,2022,Drama|Sci-Fi|Thriller,62,3.097,9005184,698128
 269638,Turning Red,2022,Animation|Children|Comedy|Fantasy,850,3.355,8097030,508947
+269666,Home Team,2022,Children|Comedy,31,2.855,14592064,817648
+269786,Navalny,2022,Documentary|Thriller,67,3.754,17041964,926676
 269820,The Tinder Swindler,2022,Documentary,303,3.485,14992922,923632
+269828,Hatching,2022,Fantasy|Horror,69,3.188,12519030,517302
 269872,Moonfall,2022,Action|Adventure|Sci-Fi,341,2.531,5834426,406759
+269950,Hellbender,2021,Horror,50,3.01,14905650,848886
+269960,You Won't Be Alone,2022,Drama|Horror|Thriller,41,3.341,8296030,883083
 270346,Kimi,2022,Thriller,227,3.07,14128670,800510
+270350,Bigbug,2022,Comedy|Sci-Fi,80,2.7,11541872,665828
+270376,Love and Leashes,2022,Comedy|Romance,31,3.435,15553956,760517
 270400,Marry Me,2022,Comedy|Romance,111,2.887,10223460,615904
 270406,I Want You Back,2022,Comedy|Romance,106,3.16,6462958,680860
 270526,The Lost City,2022,Action|Adventure|Comedy|Romance,462,3.05,13320622,752623
+270554,Blacklight,2022,Action|Thriller,61,2.443,14060094,823625
 270556,Dog,2022,Children|Comedy|Drama,115,3.252,11252248,626735
 270696,The Adam Project,2022,Adventure|Comedy|Sci-Fi,811,3.279,2463208,696806
 270698,Everything Everywhere All at Once,2022,Action|Comedy|Sci-Fi,3989,4.052,6710474,545611
 270720,Texas Chainsaw Massacre,2022,Horror|Thriller,112,2.027,11755740,632727
+270722,Ted K,2022,Crime|Drama|Thriller,31,2.71,8128276,660353
+270750,Downfall: The Case Against Boeing,2022,Documentary,53,3.509,11893274,913862
 270946,Deep Water,2022,Drama|Romance|Thriller,110,2.823,2180339,619979
 271134,Cha Cha Real Smooth,2022,Comedy|Drama|Romance,112,3.473,14376344,814340
 271136,Fire of Love,2022,Documentary,100,3.735,16227014,913823
+271194,No Exit,2022,Thriller,85,3.053,7550014,833425
 271232,Fantastic Beasts: The Secrets of Dumbledore,2022,Adventure|Fantasy,481,2.913,4123432,338953
+271313,Official Competition,2021,Comedy|Drama,57,3.588,11700260,668640
+271335,The Weekend Away,2022,Mystery|Thriller,48,2.948,14817272,840882
+271445,Taylor Tomlinson: Look at You,2022,Comedy,41,3.707,18096250,937348
+271585,Umma,2022,Horror|Mystery|Thriller,36,2.167,13235822,751237
 271631,Metal Lords,2022,Comedy|Drama,120,3.25,12141112,739993
+271741,Hit the Road,2022,Drama,31,3.371,14812782,838154
+271745,The Contractor,2022,Action|Thriller,80,2.975,10323676,628900
 271799,Sonic the Hedgehog 2,2022,Action|Children|Comedy|Sci-Fi,270,2.998,12412888,675353
 271865,X,2022,Horror|Mystery|Thriller,549,3.269,13560574,760104
 271917,The Outfit,2022,Crime|Drama|Thriller,399,3.69,14114802,799876
+272037,Windfall,2022,Crime|Drama|Thriller,93,2.876,15033192,850018
+272051,Black Crab,2022,Action|Thriller,86,2.901,6708668,760868
+272079,Jujutsu Kaisen 0,2021,Action|Adventure|Animation|Mystery,69,3.449,14331144,810693
 272135,Bodies Bodies Bodies,2022,Comedy|Horror|Thriller,347,3.274,8110652,520023
 272211,Ambulance,2022,Action|Crime|Thriller,225,2.893,4998632,763285
+272367,Father Stu,2022,Drama,60,2.917,14439896,809140
 272407,The Bad Guys,2022,Action|Animation|Children|Comedy|Crime,258,3.293,8115900,629542
+272411,Apollo 10½:  A Space Age Childhood,2022,Adventure|Animation|Comedy|Sci-Fi,85,3.376,7978758,664996
 272417,RRR,2022,Action|Drama|War,494,3.751,8178634,579974
+272483,The Bubble,2022,Comedy,98,2.367,13610562,765119
 272525,Doctor Strange in the Multiverse of Madness,2022,Action|Adventure|Fantasy,1393,3.216,9419884,453395
+272527,Choose or Die,2022,Horror|Thriller,69,2.399,11514780,838484
 272541,Men,2022,Drama|Horror|Mystery,249,3.169,13841850,780609
+272547,Moonshot,2022,Comedy|Romance|Sci-Fi,36,2.819,12585076,767825
+272663,All the Old Knives,2022,Thriller,71,3.268,3706352,294793
+273129,Memory,2022,Action|Crime|Mystery|Thriller,82,2.945,11827628,818397
+273131,Firestarter,2022,Fantasy|Horror|Thriller,56,2.348,1798632,532710
 273133,Hustle,2022,Comedy|Drama,529,3.56,8009428,705861
 273433,Operation Mincemeat,2022,Drama|War,159,3.296,1879016,661231
 273891,Bullet Train,2022,Action|Mystery|Thriller,1524,3.614,12593682,718930
@@ -12074,41 +12478,90 @@ movieId,title,year,genres,n_ratings,mean_rating,imdbId,tmdbId
 274195,Jurassic World Dominion,2022,Action|Adventure|Sci-Fi|Thriller,507,2.547,8041270,507086
 274197,Lightyear,2022,Action|Adventure|Animation|Children|Comedy|Sci-Fi,367,2.911,10298810,718789
 274249,Watcher,2022,Horror|Mystery|Thriller,125,3.232,12004038,807356
+274289,Emergency,2022,Comedy|Drama|Thriller,38,3.105,13650600,819309
+274675,Our Father,2022,Crime|Documentary,44,3.33,19704638,962697
 274779,Senior Year,2022,Comedy,100,2.58,5315212,800937
 274971,Thor: Love and Thunder,2022,Action|Adventure|Fantasy,1095,2.927,10648342,616037
+274975,Persuasion,2022,Drama|Romance,67,3.015,13456318,820912
 274979,Spiderhead,2022,Sci-Fi|Thriller,256,2.773,9783600,615469
 275079,Chip 'n Dale: Rescue Rangers,2022,Adventure|Animation|Children|Comedy|Fantasy|Mystery,233,3.028,3513500,420821
+275083,The Valet,2022,Comedy,49,3.357,4081630,810171
+275085,Corsage,2022,Drama,34,3.0,11992694,888321
+275091,Jackass 4.5,2022,Action|Comedy|Documentary,77,3.058,18258584,828853
 275157,"Good Luck to You, Leo Grande",2022,Comedy|Drama,115,3.443,13352968,758330
+275161,Holy Spider,2022,Crime|Drama|Thriller,64,3.344,18550140,889699
 275167,Decision to Leave,2022,Crime|Drama|Mystery|Romance,335,3.643,12477480,705996
+275169,The Stranger,2022,Crime|Thriller,76,3.382,11897478,848791
 275173,The Bob's Burgers Movie,2022,Adventure|Animation|Comedy,136,3.279,7466442,504827
+275191,Ricky Gervais: SuperNature,2022,Comedy,94,3.457,19885626,973164
+275193,The Quiet Girl,2022,Drama,73,3.644,15109082,916405
 275243,Elvis,2022,Drama,660,3.431,3704428,614934
 275245,Nope,2022,Horror|Mystery|Sci-Fi|Thriller,1312,3.49,10954984,762504
+275265,Last Seen Alive,2022,Action|Thriller,43,2.907,15004136,961484
 275433,Crimes of the Future,2022,Drama|Horror|Sci-Fi,253,3.103,14549466,819876
+275435,Armageddon Time,2022,Drama,42,3.238,10343028,615952
+275463,Norm Macdonald: Nothing Special,2022,Comedy|Documentary,32,3.359,20201450,975088
 275467,The Gray Man,2022,Action|Adventure|Thriller,578,3.128,1649418,725201
+275483,Moonage Daydream,2022,Documentary,74,3.615,9883832,957457
 275503,Aftersun,2022,Drama,495,3.989,19770238,965150
+275515,Close,2022,Drama,76,3.908,9660502,901563
+275549,Fire Island,2022,Comedy|Romance,79,3.165,15218000,846250
+275559,Interceptor,2022,Action|Adventure|Drama|Thriller,49,2.52,14174940,831946
+275669,What Is a Woman?,2022,Documentary,69,3.587,20256528,957258
+275841,Broker,2022,Drama,58,3.534,13056052,736732
 275917,Jerry & Marge Go Large,2022,Comedy,106,3.5,8323668,843847
+275919,Mrs. Harris Goes to Paris,2022,Drama,92,3.353,5151570,754609
+275985,Father of the Bride,2022,Comedy|Romance,31,3.048,13249596,746419
+275987,Brian and Charles,2022,Comedy|Sci-Fi,38,3.263,13270424,913814
 276015,Speak No Evil,2022,Horror|Mystery,104,3.293,14253846,833339
 276047,Where the Crawdads Sing,2022,Drama|Mystery,279,3.464,9411972,682507
 276087,Vengeance,2022,Comedy|Drama|Thriller,208,3.454,11976532,683340
+276137,Beavis and Butt-Head Do the Universe,2022,Animation|Comedy|Sci-Fi,88,3.341,14145426,828947
 276151,Marcel the Shell with Shoes On,2022,Adventure|Animation|Children|Comedy,260,3.781,15339456,869626
 276155,The Man From Toronto,2022,Action|Comedy,209,2.833,11671006,667739
+276231,Dragon Ball Super: Super Hero,2022,Action|Animation|Sci-Fi,36,3.222,14614892,610150
 276249,Three Thousand Years of Longing,2022,Drama|Fantasy|Romance,325,3.395,9198364,556694
 276251,DC League of Super-Pets,2022,Action|Animation|Children|Fantasy,107,2.921,8912936,539681
 276317,Minions: The Rise of Gru,2022,Action|Adventure|Animation|Children|Comedy,287,3.054,5113044,438148
+276345,The Princess,2022,Action|Fantasy,44,3.114,13406136,759175
+276433,Girl in the Picture,2022,Documentary,52,3.712,21059520,988046
 276489,The Sea Beast,2022,Adventure|Animation|Children|Fantasy,225,3.256,9288046,560057
+276511,Incantation,2022,Horror,54,3.083,18968540,864370
+276589,Vesper,2022,Adventure|Drama|Sci-Fi,80,3.25,20225374,976720
+276597,Spin Me Round,2022,Comedy,43,2.407,14596320,826942
+276687,Bill Burr: Live at Red Rocks,2022,Comedy,46,3.641,21106500,991115
+276757,Glorious,2022,Horror,43,2.977,12724306,939914
 276897,Don't Worry Darling,2022,Drama|Horror|Mystery|Thriller,379,3.227,10731256,619730
+276903,To Leslie,2022,Drama,50,3.48,8129806,823147
 276929,Prey,2022,Action|Thriller,800,3.474,11866324,766507
 277028,Thirteen Lives,2022,Drama|Thriller,289,3.856,12262116,698948
+277034,The Beasts,2022,Thriller,38,3.671,15006566,848685
+277042,Honor Society,2022,Comedy,44,2.841,16491324,929170
 277066,Triangle of Sadness,2022,Comedy|Drama,853,3.709,7322224,497828
+277112,Not Okay,2022,Comedy,64,2.734,14814040,838330
+277262,Orphan: First Kill,2022,Horror|Thriller,81,2.951,11851548,760161
+277278,Wedding Season,2022,Comedy|Romance,33,3.182,11426572,818612
+277282,Luck,2022,Adventure|Animation|Comedy|Fantasy,97,3.041,7214954,585511
+277400,Purple Hearts,2022,Drama|Romance,41,2.646,4614584,762975
+277408,Beast,2022,Horror|Thriller,60,2.6,13223398,760741
 277552,Day Shift,2022,Action|Fantasy|Horror,197,3.033,13314558,755566
 277566,Fall,2022,Thriller,190,3.034,15325794,985939
+277794,Look Both Ways,2022,Comedy|Drama|Romance,46,2.815,14298328,805327
 277856,See How They Run,2022,Comedy|Crime|Mystery,309,3.181,13640696,766475
+277978,The Invitation,2022,Horror|Thriller,82,2.75,12873562,830788
+278080,Samaritan,2022,Action|Drama|Fantasy|Sci-Fi,96,2.719,5500218,629176
+278084,Me Time,2022,Comedy,80,2.475,14309446,862551
 278176,TÁR,2022,Drama,648,3.72,14444726,817758
+278236,Terrifier 2,2022,Horror|Thriller,94,2.851,10403420,663712
+278270,The Munsters,2022,Comedy|Fantasy,36,1.806,14813212,804413
 278312,Black Adam,2022,Action|Adventure|Fantasy,485,2.657,6443346,436270
+278314,I Came By,2022,Crime|Thriller,47,2.872,15083184,852448
 278420,Weird: The Al Yankovic Story,2022,Comedy|Drama,240,3.494,17076046,928344
 278446,The Banshees of Inisherin,2022,Comedy|Drama,1602,3.829,11813216,674324
 278578,All Quiet on the Western Front,2022,Action|Drama|War,1276,3.815,1016150,49046
 278586,Barbarian,2022,Horror|Thriller,730,3.514,15791034,913290
+278612,Clerks III,2022,Comedy,84,2.679,11128440,635891
+278640,Pinocchio,2022,Adventure|Children|Fantasy,77,2.084,4593060,532639
 278690,Amsterdam,2022,Crime|Drama|Mystery,253,2.949,10304142,664469
 278702,Glass Onion: A Knives Out Mystery,2022,Comedy|Crime|Mystery,2127,3.631,11564570,661374
 278794,Pearl,2022,Horror|Mystery|Thriller,364,3.654,18925334,949423
@@ -12118,53 +12571,116 @@ movieId,title,year,genres,n_ratings,mean_rating,imdbId,tmdbId
 278876,Ticket to Paradise,2022,Comedy|Romance,158,2.934,14109724,800939
 278964,Do Revenge,2022,Comedy,149,3.245,13327038,762968
 278980,The Fabelmans,2022,Drama,477,3.678,14208870,804095
+279000,Jeepers Creepers: Reborn,2022,Horror|Mystery|Thriller,34,1.691,14121726,717728
+279054,Sick,2022,Horror|Thriller,39,2.885,14642626,829410
+279074,Goodnight Mommy,2022,Drama|Horror|Thriller,30,3.083,9000184,814800
+279138,Catherine Called Birdy,2022,Adventure|Drama,30,3.317,11727866,795109
+279162,Meet Cute,2022,Comedy|Drama|Romance|Sci-Fi,52,2.856,14900738,843543
 279182,Smile,2022,Horror,456,3.207,15474916,882598
 279184,Hocus Pocus 2,2022,Children|Comedy|Fantasy,140,2.771,11909878,642885
+279188,Deadstream,2022,Comedy|Horror,73,3.288,12788488,886083
+279204,Bandit,2022,Crime|Drama,39,3.231,9853500,842942
+279218,Lou,2022,Action|Thriller,57,2.956,5315210,429473
+279226,Athena,2022,Action|Drama|Thriller,50,3.24,15445056,852046
+279306,The Greatest Beer Run Ever,2022,Comedy|Drama|War,80,3.531,10268488,597922
 279334,Bros,2022,Comedy|Romance,117,3.056,9731598,614939
+279384,Sissy,2022,Horror|Thriller,34,3.132,9602472,934207
+279402,Entergalactic,2022,Animation|Comedy|Drama,37,3.365,10687116,1027014
 279412,Enola Holmes 2,2022,Adventure|Crime|Mystery,359,3.423,14641788,829280
 279414,Black Panther: Wakanda Forever,2022,Action|Adventure|Sci-Fi,743,3.102,9114286,505642
+279428,Significant Other,2022,Horror|Sci-Fi|Thriller,36,2.944,15353964,901385
+279484,Falling for Christmas,2022,Comedy|Romance,68,2.5,14715170,833097
+279554,Mr. Harrigan's Phone,2022,Horror|Thriller,51,2.873,12908110,723419
+279560,"Lyle, Lyle, Crocodile",2022,Children|Comedy,40,2.75,14668630,830784
 279562,Hellraiser,2022,Horror|Mystery|Thriller,155,3.071,0887261,338947
+279594,Luckiest Girl Alive,2022,Drama|Mystery|Thriller,74,3.203,4595186,799546
 279630,Werewolf by Night,2022,Action|Fantasy,175,3.38,15318872,894205
+279694,The Redeem Team,2022,Documentary,31,3.339,21837726,1018648
 279710,Women Talking,2022,Drama,159,3.506,13669038,777245
+279756,How to Blow Up a Pipeline,2022,Crime|Drama|Thriller,45,3.567,21440780,1008048
 279780,Halloween Ends,2022,Horror|Thriller,151,2.579,10665342,616820
 279812,The Menu,2022,Comedy|Horror,1631,3.661,9764362,593643
+279814,Rosaline,2022,Comedy|Romance,37,3.149,1777606,826769
 279894,White Noise,2022,Comedy|Drama,195,2.972,6160448,744594
+279912,Piggy,2022,Drama|Horror|Thriller,43,3.116,10399608,848058
+279956,The School for Good and Evil,2022,Action|Drama|Fantasy,54,2.843,2935622,779782
+280082,Till,2022,Drama,30,3.55,4960748,854239
 280100,The Guardians of the Galaxy Holiday Special,2022,Adventure|Comedy|Sci-Fi,321,3.232,13623136,774752
 280114,The Good Nurse,2022,Crime|Drama|Mystery,131,3.347,4273800,541134
+280174,Wendell & Wild,2022,Adventure|Animation|Comedy|Fantasy,72,3.049,5181830,511817
 280202,Talk to Me,2022,Horror,166,3.524,10638522,1008042
 280218,Avatar: The Way of Water,2022,Action|Adventure|Sci-Fi,1059,3.448,1630029,76600
 280236,Spirited,2022,Comedy,124,3.109,10999120,632856
 280258,The Wonder,2022,Drama|Mystery|Thriller,132,3.25,9288822,823766
+280260,Causeway,2022,Drama,47,3.436,10192406,595586
+280310,Skinamarink,2022,Horror,87,2.966,21307994,994143
+280342,"BARDO, False Chronicle of a Handful of Truths",2022,Comedy|Drama,44,3.136,14176542,685691
+280372,Empire of Light,2022,Drama|Romance,55,3.218,14402146,814757
+280406,All the Beauty and the Bloodshed,2022,Documentary,43,3.651,21374850,1004663
+280452,Good Night Oppy,2022,Documentary,31,3.435,14179942,972545
 280866,She Said,2022,Drama,114,3.566,14807308,837881
 280868,Guillermo del Toro's Pinocchio,2022,Animation|Children|Drama|Fantasy,501,3.6,1488589,555604
+280890,Slumberland,2022,Adventure|Children|Fantasy,52,3.24,13320662,668461
+280900,A Christmas Story Christmas,2022,Children|Comedy,47,2.819,17220704,929340
+280906,Disenchanted,2022,Children|Comedy|Fantasy,72,2.639,1596342,338958
 280990,The Pale Blue Eye,2022,Crime|Horror|Mystery|Thriller,287,3.16,14138650,800815
 280992,Troll,2022,Action|Adventure|Fantasy,121,2.599,11116912,736526
+281002,Devotion,2022,Drama|War,52,3.125,7693316,653851
 281004,Strange World,2022,Adventure|Animation|Children|Sci-Fi,122,2.844,10298840,877269
+281056,The Swimmers,2022,Drama,55,3.545,8745676,821881
+281060,Stutz,2022,Documentary,42,3.31,21819228,799375
+281082,Roald Dahl's Matilda the Musical,2022,Children|Comedy|Fantasy,92,3.337,3447590,668482
+281086,The People We Hate at the Wedding,2022,Comedy,32,2.891,9071456,802372
 281096,Puss in Boots: The Last Wish,2022,Adventure|Animation|Children|Comedy|Fantasy,1301,3.922,3915174,315162
 281188,Suzume,2022,Adventure|Animation|Drama|Fantasy,113,3.761,16428256,916224
 281190,Babylon,2022,Comedy|Drama,391,3.371,10640346,615777
+281202,Emancipation,2022,Drama|Thriller,36,3.194,12530246,715931
 281208,Violent Night,2022,Action|Comedy,255,3.312,12003946,899112
+281556,God's Crooked Lines,2022,Drama|Mystery|Thriller,45,4.044,13229894,890980
+281800,Whitney Houston: I Wanna Dance with Somebody,2022,Drama,36,2.986,12193804,696157
+281808,EO,2022,Adventure|Drama,49,3.224,19652910,785398
+281890,This Place Rules,2022,Documentary,76,3.586,23950956,1024433
 281904,Infinity Pool,2023,Horror|Sci-Fi|Thriller,202,3.262,10365998,667216
+282041,"The Boy, the Mole, the Fox and the Horse",2022,Animation|Children|Drama,38,3.25,22667880,995133
 282125,Ant-Man and the Wasp: Quantumania,2023,Adventure|Comedy|Sci-Fi,501,2.797,10954600,640146
 282147,M3GAN,2023,Horror|Sci-Fi|Thriller,454,3.216,8760708,536554
 282161,A Man Called Otto,2022,Comedy|Drama,333,3.631,7405458,937278
+282401,Return to Seoul,2022,Drama,32,3.578,19719836,952701
 282561,Operation Fortune: Ruse de Guerre,2023,Action|Comedy|Thriller,180,3.133,7985704,739405
 282649,Knock at the Cabin,2023,Horror|Mystery|Thriller,297,2.978,15679400,631842
 282671,Plane,2023,Action|Thriller,168,3.238,5884796,646389
+282753,Sharper,2023,Crime|Drama|Thriller,76,3.461,12573454,717980
+282799,The Hatchet Wielding Hitchhiker,2023,Crime|Documentary,38,2.868,24509990,1061117
 282835,65,2023,Sci-Fi|Thriller,210,2.681,12261776,700391
 282843,Missing,2023,Drama|Mystery|Thriller,161,3.509,10855768,768362
 282983,You People,2023,Comedy|Romance,148,2.831,14826022,866413
+282999,Shotgun Wedding,2022,Action|Comedy,71,2.754,9686790,758009
+283133,80 for Brady,2023,Comedy|Drama,37,2.676,18079362,942922
+283137,Theater Camp,2023,Comedy,40,3.675,21232992,986054
 283139,Sisu,2023,Action|War,174,3.414,14846026,840326
 283177,Cocaine Bear,2023,Comedy|Crime|Thriller,285,2.861,14209916,804150
 283223,Shazam! Fury of the Gods,2023,Action|Comedy|Fantasy,232,2.877,10151854,594767
+283425,Magic Mike's Last Dance,2023,Comedy|Drama|Romance,39,2.897,16280138,906221
 283577,Past Lives,2023,Drama|Romance,125,4.004,13238346,666277
+283657,Your Place or Mine,2023,Comedy|Romance,70,2.814,12823454,703451
+283801,Jesus Revolution,2023,Drama,31,3.613,10098448,719256
 283873,John Wick: Chapter 4,2023,Action|Crime|Thriller,861,3.717,10366206,603692
+284167,Luther: The Fallen Sun,2023,Crime|Drama,80,3.225,3155298,722149
+284193,We Have a Ghost,2023,Adventure|Children|Comedy|Fantasy,65,2.938,7798604,852096
 284291,Tetris,2023,Drama,213,3.521,12758060,726759
 284293,The Covenant,2023,Action|Drama|Thriller|War,259,3.693,4873118,882569
+284411,Champions,2023,Comedy|Drama,51,3.353,15339570,933419
 284489,Creed III,2023,Action|Drama,182,3.255,11145118,677179
+284747,Chris Rock: Selective Outrage,2023,Comedy,49,3.041,23571908,1065890
 284879,Scream VI,2023,Horror|Mystery|Thriller,230,3.204,17663992,934433
+284937,Hunger,2023,Drama,30,3.433,22695402,1071806
+285109,To Catch a Killer,2023,Action|Crime|Thriller,63,3.183,10275534,605886
 285301,Dungeons & Dragons: Honor Among Thieves,2023,Action|Adventure|Fantasy,740,3.691,2906216,493529
+285565,Inside,2023,Drama|Thriller,56,2.929,14781036,958196
 285593,Guardians of the Galaxy Volume 3,2023,Action|Adventure|Sci-Fi,980,3.729,6791350,447365
+285597,Rye Lane,2023,Comedy|Romance,60,3.65,15893750,1049638
+285601,Boston Strangler,2023,Crime|Thriller,62,3.371,2560078,881164
+285833,Bottoms,2023,Comedy,61,3.385,17527468,814776
 285851,Air: Courting a Legend,2023,Drama,354,3.5,16419074,964980
 285925,Ghosted,2023,Action|Adventure|Comedy|Romance,114,2.974,15326988,868759
 285947,Murder Mystery 2,2023,Action|Comedy|Mystery,155,2.977,15255288,638974
@@ -12172,21 +12688,54 @@ movieId,title,year,genres,n_ratings,mean_rating,imdbId,tmdbId
 286097,The Pope's Exorcist,2023,Horror|Mystery,111,2.919,13375076,758323
 286107,Renfield,2023,Action|Comedy|Horror,250,3.132,11358390,649609
 286131,The Super Mario Bros. Movie,2023,Adventure|Animation|Children|Comedy|Fantasy,538,3.288,6718170,502356
+286251,The Portable Door,2023,Adventure|Comedy|Fantasy,30,2.95,11820950,830896
 286355,Beau Is Afraid,2023,Adventure|Comedy|Fantasy,206,3.583,13521006,798286
 286357,Evil Dead Rise,2023,Horror|Thriller,233,3.167,13345606,713704
+286411,The Last Kingdom: Seven Kings Must Die,2023,Action|Adventure|Drama|War,39,3.192,15767808,948713
+286569,"Are You There God? It's Me, Margaret.",2023,Comedy|Drama,58,3.595,9185206,555285
+286703,Polite Society,2023,Action|Adventure|Comedy,45,3.511,18257464,977223
+286761,John Mulaney: Baby J,2023,Comedy,68,3.669,27141610,1093247
 286777,BlackBerry,2023,Comedy|Drama,129,3.566,21867434,1016084
+286801,Peter Pan & Wendy,2023,Adventure|Children|Fantasy,30,2.033,5635026,420808
+286881,The Artifice Girl,2023,Drama|Sci-Fi|Thriller,40,3.338,20859464,983282
 286897,Spider-Man: Across the Spider-Verse,2023,Action|Adventure|Animation|Sci-Fi,1133,4.207,9362722,569094
 286899,Transformers: Rise of the Beasts,2023,Action|Adventure|Sci-Fi,105,2.743,5090568,667538
 286901,The Flash,2023,Action|Adventure|Sci-Fi,251,2.912,0439572,298618
 286903,Elemental,2023,Animation|Children|Comedy|Fantasy|Romance,179,3.388,15789038,976573
 286905,Indiana Jones and the Dial of Destiny,2023,Action|Adventure,293,3.201,1462764,335977
+286951,Hypnotic,2023,Crime|Mystery|Thriller,64,2.688,8080204,536437
+287213,The Mother,2023,Action|Thriller,41,2.634,6968614,552688
 287377,Fast X,2023,Action|Crime,147,2.776,5433140,385687
+287397,Kandahar,2023,Action|Thriller,38,2.947,5761544,717930
+287591,You Hurt My Feelings,2023,Comedy|Drama,46,3.174,15771916,890215
+287609,The Blackening,2023,Comedy|Horror,52,3.048,11703244,1008392
 287633,Asteroid City,2023,Comedy|Drama|Romance|Sci-Fi,366,3.481,14230388,747188
+287635,The Boogeyman,2023,Horror|Mystery,52,3.0,3427252,532408
 287699,Oppenheimer,2023,Drama,1152,4.083,15398776,872585
+287731,Reality,2023,Drama,57,3.237,24068064,985617
+287823,Joy Ride,2023,Comedy,61,3.164,15268244,864168
 288167,Extraction 2,2023,Action|Thriller,182,3.283,12263384,697843
 288265,Mission: Impossible - Dead Reckoning Part One,2023,Action|Adventure|Thriller,424,3.769,9603212,575264
 288269,No Hard Feelings,2023,Comedy|Romance,191,3.27,15671028,884605
+288279,Cobweb,2023,Horror|Thriller,42,3.167,9100018,709631
 288311,Nimona,2023,Action|Adventure|Animation|Fantasy|Sci-Fi,198,3.803,19500164,961323
 288513,Barbie,2023,Comedy,939,3.668,1517268,346698
+288529,The Last Voyage of the Demeter,2023,Horror|Thriller,54,2.861,1001520,635910
+288571,Blue Beetle,2023,Action|Sci-Fi,61,2.934,9362930,565770
+288669,Insidious: The Red Door,2023,Horror|Mystery|Thriller,58,2.784,13405778,614479
+288679,The Out-Laws,2023,Action|Comedy|Romance,57,2.868,11274492,921636
+288765,Bird Box Barcelona,2023,Horror|Thriller,41,2.78,14400246,805320
 288861,They Cloned Tyrone,2023,Comedy|Mystery|Sci-Fi,109,3.321,9873892,736769
+288979,A Haunting in Venice,2023,Crime|Drama|Mystery,59,3.28,22687790,945729
+289021,Haunted Mansion,2023,Comedy|Fantasy|Horror,39,2.718,1695843,616747
+289097,Gran Turismo,2023,Action|Drama,56,3.402,4495098,980489
 289253,Teenage Mutant Ninja Turtles: Mutant Mayhem,2023,Action|Animation|Children|Comedy|Sci-Fi,105,3.59,8589698,614930
+289295,Meg 2: The Trench,2023,Action|Comedy|Horror|Sci-Fi,80,2.362,9224104,615656
+289297,Heart of Stone,2023,Action|Thriller,60,2.975,13603966,724209
+289689,Strays,2023,Comedy,32,3.078,15153532,912908
+289727,"Red, White & Royal Blue",2023,Comedy|Drama|Romance,45,3.5,10172266,930094
+290105,You Are So Not Invited to My Bat Mitzvah,2023,Comedy,33,3.015,21276878,999644
+290213,The Equalizer 3,2023,Action|Crime|Thriller,56,3.357,17024450,926393
+290407,No One Will Save You,2023,Horror|Sci-Fi|Thriller,57,2.877,14509110,820609
+290573,The Creator,2023,Action|Sci-Fi|Thriller,46,3.326,11858890,670292
+290767,Love at First Sight,2023,Drama|Romance,34,3.412,13444014,353577

@@ -73,7 +73,7 @@ export default function Home({ selectionCount }) {
       </section>
 
       <footer className="border-t border-zinc-800 pt-6 text-xs text-zinc-500">
-        Données : MovieLens 32M (GroupLens, Université du Minnesota), films ayant au moins 100 notes.
+        Données : MovieLens 32M (GroupLens, Université du Minnesota), notes données jusqu’en octobre 2023.
       </footer>
     </div>
   )

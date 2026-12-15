@@ -1,6 +1,7 @@
 """Précalcul des fichiers utilisés par l'API, à partir de MovieLens 32M.
 
-1. garde les films ayant au moins MIN_RATINGS notes ;
+1. garde les films ayant au moins MIN_RATINGS notes (MIN_RATINGS_RECENT pour les films récents,
+   qui ont eu moins de temps pour être notés) ;
 2. factorise la matrice utilisateurs x films (centrée par utilisateur) avec TruncatedSVD ;
 3. enregistre dans artifacts/ :
    - movies.csv        : catalogue filtré (titre lisible, année, genres, nb de notes, note moyenne, ids IMDb/TMDB)
@@ -22,6 +23,8 @@ from sklearn.decomposition import TruncatedSVD
 from src.data import ARTIFACTS_DIR, LARGE, dataset_dir, download_data
 
 MIN_RATINGS = 100
+MIN_RATINGS_RECENT = 30  # seuil des films sortis à partir de RECENT_YEAR
+RECENT_YEAR = 2020
 N_FACTORS = 64
 ARTICLES = r"The|A|An|Les|La|Le|L'|Il|El|Der|Die|Das|Los|Las|Lo|Os|As|Une|Un"
 
@@ -49,6 +52,13 @@ def readable_title(title: str) -> str:
     return title
 
 
+def min_ratings(movie_ids) -> np.ndarray:
+    """Nombre de notes exigé pour chaque film, selon son année de sortie."""
+    titles = pd.read_csv(dataset_dir(LARGE) / "movies.csv").set_index("movieId")["title"]
+    years = titles.str.extract(r"\((\d{4})\)\s*$")[0].astype(float).reindex(movie_ids)
+    return np.where(years >= RECENT_YEAR, MIN_RATINGS_RECENT, MIN_RATINGS)
+
+
 def build_catalog(movie_ids, counts, sums) -> pd.DataFrame:
     folder = dataset_dir(LARGE)
     movies = pd.read_csv(folder / "movies.csv").set_index("movieId")
@@ -73,7 +83,7 @@ def main():
 
     # 1. Films assez notés
     movie_ids, movie_idx, counts = np.unique(r["movieId"], return_inverse=True, return_counts=True)
-    keep_movie = counts >= MIN_RATINGS
+    keep_movie = counts >= min_ratings(movie_ids)
     keep = keep_movie[movie_idx]
     new_pos = np.cumsum(keep_movie) - 1  # position du film dans le catalogue filtré
     cols = new_pos[movie_idx[keep]].astype(np.int32)
@@ -81,7 +91,7 @@ def main():
     _, rows = np.unique(r["userId"][keep], return_inverse=True)
     del r, movie_idx, keep
     n_users, n_movies = rows.max() + 1, int(keep_movie.sum())
-    print(f"{n_movies:,} films avec au moins {MIN_RATINGS} notes, {len(ratings):,} notes, {n_users:,} utilisateurs")
+    print(f"{n_movies:,} films avec au moins {MIN_RATINGS} notes ({MIN_RATINGS_RECENT} depuis {RECENT_YEAR}), {len(ratings):,} notes, {n_users:,} utilisateurs")
 
     # 2. Matrice centrée par utilisateur puis SVD tronquée
     user_mean = np.bincount(rows, weights=ratings) / np.bincount(rows)
